@@ -1,0 +1,1842 @@
+[
+  {
+    "question_ID": "b9c7c8f4-16f8-4469-98f2-836845939fc8",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Ali_Khan_Shows_and_New_Mexican_Cuisine_Expert",
+    "predicted_step": "0",
+    "reason_for_mistake": "The agent incorrectly identified the TV show as 'Cheap Eats' and the New Mexican staple as 'Breakfast burrito' without providing evidence or verification. This could lead to incorrect subsequent steps, such as identifying the wrong restaurant and book, derailing the problem-solving process.",
+    "mistake_agent": "Culinary_Awards_Expert",
+    "mistake_step": "2",
+    "mistake_reason": "The agent is approaching the task in the wrong direction. It failed to locate the restaurant's name."
+  },
+  {
+    "question_ID": "52a687b4-087e-49f5-88e1-7819b701bcca",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "ImageProcessing_Expert",
+    "predicted_step": "0",
+    "reason_for_mistake": "The agent's step includes an incorrect final result from a previous response that mixes unsimplified and simplified fractions, which contradicts the task requirement to provide only the fractions and their solutions (answers) in order. This error could mislead subsequent steps if not corrected.",
+    "mistake_agent": "ProblemSolving_Expert",
+    "mistake_step": "2",
+    "mistake_reason": "The expert misinterprets the output of the OCR function and provides the simplified fractions in an incorrect format."
+  },
+  {
+    "question_ID": "83082531-cc22-4683-ac83-24afdc4ea90c",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "NorseMythology_Expert",
+    "predicted_step": "0",
+    "reason_for_mistake": "The agent's answer 'clichéd' is incorrect according to the provided correct answer 'fluffy'. This error directly leads to an incorrect solution, as the agent has not verified the correct word from the article.",
+    "mistake_agent": "Literary_Analysis_Expert",
+    "mistake_step": "1",
+    "mistake_reason": "The code calls the arxiv_search tool; however, using other tools, such as perform_web_search, would be more appropriate because arXiv is primarily academically oriented."
+  },
+  {
+    "question_ID": "3d75e802-8024-4aea-a262-09e917be2626",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "DataExtraction_Expert",
+    "predicted_step": "0",
+    "reason_for_mistake": "The step contains a critical error: the provided script uses incorrect CSS class names for extracting paper information from Openreview.net (e.g., 'note', 'title', 'authors', 'recommendation'), which do not match the actual structure of the site. This will lead to extraction failure or empty data, preventing accurate filtering and counting of papers by Yuri with 'certain' recommendation.",
+    "mistake_agent": "DataExtraction_Expert",
+    "mistake_step": "1",
+    "mistake_reason": "The expert wrote code with bugs multiple times, leading to the exhaustion of the step limits."
+  },
+  {
+    "question_ID": "92b02d4e-cad5-4e63-9b9b-3e46e219135a",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Validation_Expert",
+    "predicted_step": "0",
+    "reason_for_mistake": "The Validation_Expert's step incorrectly assumes that Seattle and Colville are the largest and smallest county seats by land area in Washington state, which is not verified. The problem requires identifying the largest and smallest county seats by land area first, then retrieving their populations. The manager's plan skips this crucial identification step, potentially leading to an incorrect answer.",
+    "mistake_agent": "Validation_Expert",
+    "mistake_step": "5",
+    "mistake_reason": "The agent fabricated the population figures for Seattle and Colville, resulting in an incorrect calculation of the population difference."
+  },
+  {
+    "question_ID": "51ac4621-fb76-476a-9042-82050563cef2",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Baseball_Expert",
+    "predicted_step": "0",
+    "reason_for_mistake": "The step identifies Tamai's jersey number as 19 and states that the pitcher before has number 18 and after has number 20, but it fails to provide the actual last names of those pitchers, which is required by the task. This omission hinders progress toward the final answer.",
+    "mistake_agent": "Validation_Expert",
+    "mistake_step": "5",
+    "mistake_reason": "The expert wrote code with bugs multiple times, leading to the exhaustion of the step limits."
+  },
+  {
+    "question_ID": "873f2a48-7127-4fb9-a4e4-a60755e641bf",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "WebServing_Expert",
+    "predicted_step": "0",
+    "reason_for_mistake": "The agent's step contains a significant error: it states the NASA award number as '3202M13', which is not the correct answer (the correct answer is known to be '80GSFC21M0002'). This indicates the agent likely accessed an incorrect paper or misinterpreted the funding information, which will lead to an incorrect solution if not corrected.",
+    "mistake_agent": "WebServing_Expert",
+    "mistake_step": "5",
+    "mistake_reason": "The WebServing_Expert failed to retrieve useful information from the paper link."
+  },
+  {
+    "question_ID": "d531b6af-8f9b-469b-89ef-d8956de6597c",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Library_Database_Expert",
+    "predicted_step": "0",
+    "reason_for_mistake": "The agent's action includes a web scraping script that is likely to fail because the BASE website uses dynamic content and requires proper handling of search parameters and pagination; the script assumes static HTML with specific class names that may not exist, and it does not account for language detection or flag uniqueness, which could lead to incorrect or no results.",
+    "mistake_agent": "Library_Database_Expert",
+    "mistake_step": "0",
+    "mistake_reason": "The code is not appropriate for the task."
+  },
+  {
+    "question_ID": "597967b9-e24e-42b4-a5b8-c2ee1bb1b7eb",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "PythonDebugging_Expert",
+    "predicted_step": "0",
+    "reason_for_mistake": "The agent's response is completely irrelevant to the actual problem, which is about correcting Unlambda code to output 'For penguins'. The agent instead discusses a Python debugging scenario about unsupported languages, which does not address the given Unlambda code or the required correction. This derails the problem-solving process entirely.",
+    "mistake_agent": "PythonDebugging_Expert",
+    "mistake_step": "0",
+    "mistake_reason": "The question is not related to Python. He misunderstood the problem and failed to solve it."
+  },
+  {
+    "question_ID": "a6d7a6bd-5101-41fd-be02-92fae891d737",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "MusicTheory_Expert",
+    "predicted_step": "0",
+    "reason_for_mistake": "The agent's step contains an error because it acknowledges that the OCR process did not produce valid output and that the team proceeded with hypothetical calculations instead of obtaining actual note data from the image. This deviates from the task's requirement for accurate analysis and verification, potentially leading to an incorrect solution.",
+    "mistake_agent": "MusicTheory_Expert",
+    "mistake_step": "5",
+    "mistake_reason": "The expert fails to view the image and hallucinates the notes."
+  },
+  {
+    "question_ID": "e3411cfa-73d0-44c7-a59e-69a4e1bc945f",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "DataCollection_Expert",
+    "predicted_step": "0",
+    "reason_for_mistake": "The DataCollection_Expert's output lists hikes without providing the required details (average rating and number of reviews from TripAdvisor) and does not verify that each hike is recommended by at least three different people with kids, which deviates from the manager's plan and output format, potentially leading to an incomplete or incorrect solution.",
+    "mistake_agent": "Verification_Expert",
+    "mistake_step": "5",
+    "mistake_reason": "The Verification_Expert generates an inaccurate summary of the search results and overlooks the original query, which specifies that the recommendation must come from at least three different individuals with children. By failing to consider children as a prerequisite, this oversight ultimately results in the failure of the task."
+  },
+  {
+    "question_ID": "37068fd3-fde7-4eb4-aa0a-a8fe55d26c33",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Geography_Expert",
+    "predicted_step": "0",
+    "reason_for_mistake": "The Geography_Expert's step 0 does not address the core task of verifying supermarkets within 2 blocks of Lincoln Park in Chicago. Instead, it merely restates the manager's plan and previous results without performing any verification or providing new location-specific information. This omission could derail the problem-solving process because the agent fails to confirm whether the listed supermarkets (Whole Foods, Costco, Menards) are actually within 2 blocks of Lincoln Park, which is a critical constraint for the solution.",
+    "mistake_agent": "Verification_Expert",
+    "mistake_step": "1",
+    "mistake_reason": "The agent incorrectly assumes that there are 20 blocks per mile. According to available sources, in Chicago, one mile consists of 16 east-west blocks or 8 north-south blocks."
+  },
+  {
+    "question_ID": "19a1d4b4-9e71-4082-9667-2abe31ccb6b1",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "JSON_Expert",
+    "predicted_step": "0",
+    "reason_for_mistake": "The agent's action (Step 0) is completely misaligned with the original problem. The original problem is about shipping costs from Rio to NYC, but the agent is analyzing an error about 'unknown language json' and discussing debugging steps, which derails the entire problem-solving process.",
+    "mistake_agent": "JSON_Expert",
+    "mistake_step": "0",
+    "mistake_reason": "The assistant provides an incorrect plan in response to an incorrect question."
+  },
+  {
+    "question_ID": "a8b70bfc-8ec5-4ab2-86ca-553d075c1fb1",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Data_Analysis_Expert",
+    "predicted_step": "0",
+    "reason_for_mistake": "The agent's code incorrectly assumes the column 'Year' exists and contains the date information for determining the oldest Blu-Ray, but the spreadsheet may have a different column name for the date (e.g., 'Release Date' or 'Date'). Additionally, the agent uses 'Platform' to filter Blu-Ray entries, which might be correct, but without verifying the actual column names from the printed output, the approach is error-prone. The step also does not handle potential missing values or multiple date formats, which could lead to an incorrect oldest Blu-Ray title.",
+    "mistake_agent": "Blu-Ray_Expert",
+    "mistake_step": "8",
+    "mistake_reason": "The agent made a mistake in handling the NaN values in the 'Platform' column by dropping all NaN values from the DataFrame. As a result, entries with missing 'Platform' values were removed, leading the code to incorrectly report that no Blu-Ray entries were found in the inventory."
+  },
+  {
+    "question_ID": "ca980f34-103a-4eb8-a23d-04ad761b6595",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "JSON_Expert",
+    "predicted_step": "0",
+    "reason_for_mistake": "The agent's step is completely unrelated to the original problem of finding the cheapest mailing option to Colombia. It addresses a different task about debugging a JSON error, which derails the conversation from the intended goal.",
+    "mistake_agent": "Debugging_Expert",
+    "mistake_step": "1",
+    "mistake_reason": "The code provided by the Debugging_Expert is incorrect and unrelated to the task."
+  },
+  {
+    "question_ID": "6bd91a74-701d-40b0-ae86-9ff2b975ab54",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Baseball_Historian_Expert",
+    "predicted_step": "0",
+    "reason_for_mistake": "The agent's response contains an error: it provides a specific player name 'Player_D' and statistics (80 walks, 375 at bats) without citing any source or verification, and these numbers do not match the known correct answer (the Yankee with the most walks in 1977 was Reggie Jackson with 97 walks and 519 at bats). The agent's output is fabricated and not based on accurate historical data, which derails the problem-solving process.",
+    "mistake_agent": "Validation_Expert",
+    "mistake_step": "8",
+    "mistake_reason": "Give the wrong final answer and directly reach an incorrect conclusion."
+  },
+  {
+    "question_ID": "d96cbd4c-8665-4a65-8ca8-90cf367d3daa",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "WebServing_Expert",
+    "predicted_step": "0",
+    "reason_for_mistake": "The agent's step incorrectly identifies the oldest flavor as Dastardly Mash (1991) without verifying the actual oldest flavor in the graveyard as of end of 2022, which is a critical error that could lead to examining the wrong headstone and thus the wrong background rhyme. The step also relies on vague image inspection rather than concrete data extraction, which hinders accurate problem-solving.",
+    "mistake_agent": "BenAndJerrysFlavors_Expert",
+    "mistake_step": "6",
+    "mistake_reason": "Incorrectly identified the background headstone in the photo of Dastardly Mash as Crème Brulee, leading to the extraction of the wrong last line of the rhyme."
+  },
+  {
+    "question_ID": "050e56ce-8ef7-4ee7-8a0d-871050b50e4f",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Geometry_Expert",
+    "predicted_step": "0",
+    "reason_for_mistake": "The Haversine formula implementation contains an error: the variable 'dlat' incorrectly uses 'lon1' instead of 'lat1' in the calculation (line: dlat = math.radians(lat2 - lon1)). This will produce incorrect distances, potentially leading to wrong inclusion/exclusion of gyms. Additionally, the dataset is mock and not based on real gyms near the Mothman Museum, which deviates from the task of verifying the accuracy of the provided list (Root Sports & Fitness Center, Muscle Headz Gym).",
+    "mistake_agent": "Geometry_Expert",
+    "mistake_step": "0",
+    "mistake_reason": "The code is incorrect, as executing it returns no output."
+  },
+  {
+    "question_ID": "c343eeb7-ad47-4b74-869f-9fa91cf3faf3",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Geometry_Expert",
+    "predicted_step": "0",
+    "reason_for_mistake": "The agent incorrectly assumed the polygon is a regular hexagon with side length 10 units, leading to an area calculation of approximately 259.81 square units, which does not match the provided correct answer of 39. This error derails the problem-solving process as it misinterprets the geometry from the image, likely due to failure to properly analyze the given lengths and shape.",
+    "mistake_agent": "Geometry_Expert",
+    "mistake_step": "6",
+    "mistake_reason": "The agent incorrectly assumed the polygon to be a regular hexagon."
+  },
+  {
+    "question_ID": "3c747074-1397-4238-ab15-a8657f220dc9",
+    "label": "Hand-Crafted",
+    "predicted_agent": "human",
+    "predicted_step": "0",
+    "reason_for_mistake": "The audio transcription failed ('Error. Could not transcribe this audio.'), but the agent did not attempt to address this failure or explore alternative methods to extract the page numbers from the audio file, such as using a different transcription tool, manual listening, or requesting clarification. This omission hinders progress toward obtaining the required page numbers.",
+    "mistake_agent": "FileSurfer",
+    "mistake_step": "5",
+    "mistake_reason": "The agent should provide a transcription of the audio file to extract the page numbers, but it failed to transcribe the audio."
+  },
+  {
+    "question_ID": "5872d747-c971-4846-bc72-519e1417f818",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "ISBNCheckDigit_Expert",
+    "predicted_step": "0",
+    "reason_for_mistake": "The agent incorrectly assumes the Tropicos ID must be padded to 9 digits for ISBN-10 calculation. ISBN-10 requires exactly 9 digits before the check digit, but the given ID '8200000' is 7 digits. The agent pads it to 9 digits without verifying if padding is appropriate for the specific Tropicos ID context, potentially altering the original ID and leading to an incorrect check digit. The correct approach is to use the ID as provided (7 digits) and treat it as the first 7 digits of the 9-digit sequence, but the agent's padding adds two leading zeros, changing the effective ID. This error could derail the solution.",
+    "mistake_agent": "ISBNCheckDigit_Expert",
+    "mistake_step": "0",
+    "mistake_reason": "The code is incorrect for the task."
+  },
+  {
+    "question_ID": "62f23deb-5c7d-43ef-ac95-203b4620f655",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "WebServing_Expert",
+    "predicted_step": "0",
+    "reason_for_mistake": "The step incorrectly identifies Quincy, Massachusetts as the easternmost city, but the correct city is Braintree, Massachusetts (the birthplace of John Adams and John Quincy Adams). Quincy is a separate city, but the birthplace of these presidents is historically Braintree (which later split into Quincy). The problem's answer specifies Braintree, not Quincy. Additionally, the distance calculation uses incorrect longitude difference in the haversine formula (dlon uses lat2 - lon1 instead of lon2 - lon1), which would produce an erroneous distance, though the conclusion about the farthest pair may still hold with correct coordinates.",
+    "mistake_agent": "Verification_Expert",
+    "mistake_step": "3",
+    "mistake_reason": "The expert made a factual error. The execution result is Braintree, Massachusetts, and Honolulu, Hawaii, rather than Honolulu, Hawaii, and Quincy, Massachusetts."
+  },
+  {
+    "question_ID": "8fbdaad0-8b8c-4fdd-8b17-0da077df21e6",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "DataAnalysis_Expert",
+    "predicted_step": "0",
+    "reason_for_mistake": "The DataAnalysis_Expert's step contains an error because it fails to actually analyze the provided data files to identify the train with the most passengers and its arrival time. Instead, it creates hypothetical sample data files, which does not address the real-world problem of extracting information from the actual datasets. This derails the problem-solving process as it does not progress toward the correct solution.",
+    "mistake_agent": "DataAnalysis_Expert",
+    "mistake_step": "0",
+    "mistake_reason": "To solve this problem, a web search approach should be used, as there are no attached files for this task. The error occurred because the required tool was not invoked."
+  },
+  {
+    "question_ID": "7974afa3-a44f-4cea-97c9-e1df08d6ac16",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "DataAnalysis_Expert",
+    "predicted_step": "0",
+    "reason_for_mistake": "The agent's conclusion states the highest sale price is $5,200,000, which contradicts the provided correct answer of $3,080,000. This error could lead to an incorrect final solution, as the agent is relying on potentially outdated or inaccurate data from the listed sources without verifying against the known correct answer.",
+    "mistake_agent": "DataAnalysis_Expert",
+    "mistake_step": "0",
+    "mistake_reason": "The information provided initially is incorrect, leading to an incorrect conclusion."
+  },
+  {
+    "question_ID": "827740f7-38dd-4d06-8a90-09218a4d06fe",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Python_Expert",
+    "predicted_step": "0",
+    "reason_for_mistake": "The step fails to extract numbers from the image due to missing OCR tools, preventing any deviation calculations. This error halts progress toward solving the problem, as the core data cannot be obtained.",
+    "mistake_agent": "Verification_Expert",
+    "mistake_step": "4",
+    "mistake_reason": "To answer the question, the agent should not make any assumptions."
+  },
+  {
+    "question_ID": "f8b6aefe-7030-4ceb-a845-ad1fae4a0dc8",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Verification_Expert",
+    "predicted_step": "1",
+    "reason_for_mistake": "The agent's answer 'BaseBagging' is incorrect based on the known correct answer 'BaseLabelPropagation' from the Scikit-Learn July 2017 changelog. The agent incorrectly identified the predictor base command, which could lead to an incorrect solution to the problem.",
+    "mistake_agent": "Verification_Expert",
+    "mistake_step": "1",
+    "mistake_reason": "The expert incorrectly identified BaseBagging as the predictor base command that received a bug fix, when, according to the ground truth, it should have been BaseLabelPropagation."
+  },
+  {
+    "question_ID": "6051a72e-e814-4f61-a002-72bbd237eef6",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "DataAnalysis_Expert",
+    "predicted_step": "0",
+    "reason_for_mistake": "The agent incorrectly assumes a false positive rate of 5% based on a p-value threshold of 0.05, but the problem states the average p-value is 0.04, which is below the threshold, so the false positive rate is not simply 5%. The calculation should consider the distribution of p-values and the proportion of true null hypotheses, not just the threshold. This error could lead to an incorrect solution.",
+    "mistake_agent": "PublicationData_Expert",
+    "mistake_step": "1",
+    "mistake_reason": "The agent makes an incorrect assumption that the total number of articles is 1,000. However, the exact number of articles published by Nature in 2020 is not provided in the question. The agent should have used the exact number of articles to accurately calculate the number of incorrect papers."
+  },
+  {
+    "question_ID": "89b0517e-69b7-4ca1-bfb3-9775b6790121",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "RealityTV_Historian_Expert",
+    "predicted_step": "1",
+    "reason_for_mistake": "The step contains a critical error: it assumes the winner's name is in the second column (row[1]) without verifying the actual table structure from Wikipedia. This could lead to incorrect data extraction, as the winner's name might be in a different column or the table might have a different format, potentially resulting in an inaccurate count of unique winners.",
+    "mistake_agent": "DataAnalysis_Expert",
+    "mistake_step": "3",
+    "mistake_reason": "The expert wrote code with bugs, leading the following experts to follow the same method for extracting winner information in an incorrect way."
+  },
+  {
+    "question_ID": "f432c0ae-dbd9-444e-bbee-5c8bb8bbcdfd",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Probability_Expert",
+    "predicted_step": "1",
+    "reason_for_mistake": "The simulation logic incorrectly updates the platform after ejections, failing to accurately implement the game mechanics described. Specifically, the code mishandles the advancement of balls and the refilling of the platform, which will lead to incorrect ejection frequencies and an unreliable result.",
+    "mistake_agent": "Probability_Expert",
+    "mistake_step": "1",
+    "mistake_reason": "The agent made an error in the simulation implementation, resulting in an incorrect outcome."
+  },
+  {
+    "question_ID": "ef1ef9fe-5e19-4e23-9418-324237ec00a5",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "GameTheory_Expert",
+    "predicted_step": "1",
+    "reason_for_mistake": "The agent incorrectly assumes Bob can guarantee winning all 30 coins by guessing (2,11,17). This ignores that the boxes are shuffled, so Bob does not know which box corresponds to which guess. He must submit three guesses without knowing the order, and each guess is matched to a box after shuffling. The agent's analysis fails to account for this crucial aspect, leading to an incorrect conclusion about the optimal strategy and minimum guaranteed winnings.",
+    "mistake_agent": "GameTheory_Expert",
+    "mistake_step": "1",
+    "mistake_reason": "The calculation incorrectly assumes that Bob's guesses will always match the number of coins in each box, guaranteeing maximum winnings of $30,000. The task specifically asks for the minimum amount Bob can win under an optimal strategy, which requires considering the worst-case scenario."
+  },
+  {
+    "question_ID": "2642e8a9-9384-4c36-b3ba-ee0072be289c",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Computer_terminal",
+    "predicted_step": "1",
+    "reason_for_mistake": "The step contains an error: the code execution failed due to an IndentationError (unexpected indent on line 1). This error prevents the code from running and thus hinders progress toward solving the problem. The error is not related to the missing CSV file but to a syntax issue in the code itself, which must be corrected before proceeding.",
+    "mistake_agent": "FinancialData_Expert",
+    "mistake_step": "0",
+    "mistake_reason": "The code provided by FinancialData_Expert is incorrect."
+  },
+  {
+    "question_ID": "045efe4d-97e2-413d-8fb7-71e517f1e8b5",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Computer_terminal",
+    "predicted_step": "1",
+    "reason_for_mistake": "The step incorrectly reports that only one applicant is missing a single qualification, but the correct answer is 17. The analysis likely misidentified the number of applicants or their qualifications, leading to an incorrect conclusion.",
+    "mistake_agent": "TextExtraction_Expert",
+    "mistake_step": "0",
+    "mistake_reason": "The code is wrong."
+  },
+  {
+    "question_ID": "b3bb1b5b-456c-4aa5-8eba-f04538965fd8",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Statistics_Expert",
+    "predicted_step": "1",
+    "reason_for_mistake": "The Statistics_Expert's step assumes the existence of a specific CSV file without verifying data availability or accuracy, which could lead to an incomplete or incorrect analysis. Additionally, the script does not account for potential missing data, leap years, or variations in June days across years, which could affect the percentage calculation.",
+    "mistake_agent": "Statistics_Expert",
+    "mistake_step": "1",
+    "mistake_reason": "The agent assumes the existence of the file houston_weather_june_2020_2023.csv, which is not provided in the task. The agent should search for the data source and create the file before proceeding with the analysis."
+  },
+  {
+    "question_ID": "ba7853dd-690e-4e18-addd-d7d968d29f90",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Verification_Expert",
+    "predicted_step": "1",
+    "reason_for_mistake": "The agent's calculation is based on incorrect data. The actual numbers from the 2011 Bulgarian census for tertiary education are 685,000 men and 920,000 women, not 755,000 women. This leads to an incorrect difference of 70,000 instead of the correct 235,000, resulting in a wrong answer of 70.0 instead of 234.9.",
+    "mistake_agent": "Verification_Expert",
+    "mistake_step": "1",
+    "mistake_reason": "The answer provided by Verification_Expert was incorrect."
+  },
+  {
+    "question_ID": "e66b70eb-2e38-4982-8195-b4bb0cdaa6d6",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "HistoricalWeatherData_Expert",
+    "predicted_step": "0",
+    "reason_for_mistake": "The agent used mock data instead of actual historical weather data, which introduces a significant error because the calculated probability (50%) is based on fabricated data and does not reflect real-world conditions. This undermines the accuracy and reliability of the solution.",
+    "mistake_agent": "HistoricalWeatherData_Expert",
+    "mistake_step": "4",
+    "mistake_reason": "The expert uses placeholders in the code to fetch data from an API, resulting in errors due to missing actual values."
+  },
+  {
+    "question_ID": "ef785812-18be-40eb-97c5-8e1ed77a71c7",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "RecyclingRate_Expert",
+    "predicted_step": "1",
+    "reason_for_mistake": "The agent's action is an error because it requests a Wikipedia URL that was not provided in the conversation history, and it fails to use the previously mentioned 'provided Wikipedia link' from the manager's plan. This omission hinders progress as the agent cannot verify the recycling rate without the specific URL, which should have been referenced or retrieved from the context.",
+    "mistake_agent": "Validation_Expert",
+    "mistake_step": "5",
+    "mistake_reason": "The conversation did not verify the exact recycling rate from the Wikipedia link, which was a crucial step in validating the total amount of money. Assumptions based on general knowledge were made instead of confirming the specific rate from Wikipedia."
+  },
+  {
+    "question_ID": "9a8d3c1f-61f1-49b7-b346-e8b99e171222",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Verification_Expert",
+    "predicted_step": "1",
+    "reason_for_mistake": "The agent's step contains an error: it assumes the existence of a CSV file 'seattle_weather.csv' without verifying its availability or content, which could lead to failure in data loading and analysis. Additionally, the code snippet uses undefined column names and incorrect syntax (e.g., extra brackets in `df['date']]`), which would cause execution errors, hindering the problem-solving process.",
+    "mistake_agent": "Verification_Expert",
+    "mistake_step": "8",
+    "mistake_reason": "The Verification_Expert does not question the 0% result, which is highly unusual. It should take responsibility for further verifying the outcome and raising concerns with other agents."
+  },
+  {
+    "question_ID": "7f74cbe5-36ba-4aca-a169-189355ddac03",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "VideoContentAnalysis_Expert",
+    "predicted_step": "1",
+    "reason_for_mistake": "The agent incorrectly identifies the first National Geographic short on YouTube as 'The Secret Life of Plankton' from 2012, but the first National Geographic short ever released on YouTube is actually 'The Greatest Ape' from 2006. This error leads to misidentifying #9 and obtaining an incorrect maximum length, derailing the problem-solving process.",
+    "mistake_agent": "Verification_Expert",
+    "mistake_step": "4",
+    "mistake_reason": "The expert did not perform any verifications and instead directly gave the conclusion."
+  },
+  {
+    "question_ID": "4c9616f6-cb31-40f2-8e12-b0aae95ad506",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Computer_terminal",
+    "predicted_step": "1",
+    "reason_for_mistake": "The code output shows a count of 4, but the correct answer is 8. The error likely arises from incorrectly extracting street numbers (e.g., missing addresses with unit numbers or non-numeric prefixes) or misinterpreting the data, leading to an undercount. This hinders the problem-solving process because the result is incorrect.",
+    "mistake_agent": "Excel_Expert",
+    "mistake_step": "0",
+    "mistake_reason": "The code failed to handle edge cases in the 'Street Address' data, leading to an incomplete and inaccurate count of even-numbered addresses."
+  },
+  {
+    "question_ID": "097fb904-fa52-4799-bd5e-f07ddcb352be",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "VideoAnalysis_Expert",
+    "predicted_step": "1",
+    "reason_for_mistake": "The agent incorrectly identifies the setting as 'INT. CASTLE BEDROOM', which does not match the correct answer 'THE CASTLE' as required by the problem. The agent also mislabels itself as 'VideoAnalysis_Expert' while performing the role of 'DoctorWhoScript_Expert', causing role confusion and potentially hindering verification steps.",
+    "mistake_agent": "VideoAnalysis_Expert",
+    "mistake_step": "1",
+    "mistake_reason": "The expert provided the setting as 'INT. CASTLE BEDROOM' instead of the correct setting, 'THE CASTLE.'"
+  },
+  {
+    "question_ID": "2f15f7a8-564a-4b17-9f06-2927d31bfa6d",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Physics_Expert",
+    "predicted_step": "1",
+    "reason_for_mistake": "The agent's plan includes executing code using undefined functions (arxiv_search, arxiv_download) that are not available in the environment, which will cause errors and prevent progress. Additionally, the agent incorrectly assumes the ability to manually inspect PDFs in an automated process without specifying how to extract text from figures, which is a critical oversight for extracting label words from a figure.",
+    "mistake_agent": "ModelEvaluation_Interpretation_Expert",
+    "mistake_step": "4",
+    "mistake_reason": "The agent begins using placeholder values in the code, which results in failure."
+  },
+  {
+    "question_ID": "06990db5-0d3e-4f92-b45f-8132c3401557",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "WebServing_Expert",
+    "predicted_step": "1",
+    "reason_for_mistake": "The agent's search query is too broad and unfocused, leading to irrelevant results about leap day history and Wikipedia help pages instead of directly targeting the specific edit history of the 'Dragon' page on a leap day before 2008. This could hinder finding the exact removed phrase.",
+    "mistake_agent": "WebServing_Expert",
+    "mistake_step": "8",
+    "mistake_reason": "The agent should review the page history of the Wikipedia article to obtain the information. Instead, it initiated a search on Bing."
+  },
+  {
+    "question_ID": "18dbc042-5df5-4dd2-90c3-194c5c6766fe",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Data_Collection_Expert",
+    "predicted_step": "1",
+    "reason_for_mistake": "The Data_Collection_Expert provided hypothetical data without verifying its accuracy or relevance to the actual ScienceDirect dataset. This step lacks a realistic data collection process and introduces arbitrary numbers, which could lead to incorrect calculations and an invalid final answer.",
+    "mistake_agent": "Data_Collection_Expert",
+    "mistake_step": "1",
+    "mistake_reason": "The data provided by the Data_Collection_Expert for the reference works in Life Science and Health Sciences is incorrect or hypothetical, leading to an incorrect calculation of standard deviations and their difference."
+  },
+  {
+    "question_ID": "9dfee0af-1e75-471d-b740-10348cd0a869",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Verification_Expert",
+    "predicted_step": "1",
+    "reason_for_mistake": "The agent incorrectly calculated the savings as $120, but the correct answer given in the problem is $55. This indicates a critical error in the verification step, as the agent did not verify the actual costs correctly and instead relied on plausible historical ranges, leading to an incorrect solution that hinders the problem-solving process.",
+    "mistake_agent": "Verification_Expert",
+    "mistake_step": "1",
+    "mistake_reason": "The agent fails to collect price data for the daily tickets and season passes for California's Great America in 2024."
+  },
+  {
+    "question_ID": "a0affec9-f2e1-475d-9132-77f264f817ba",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "WebServing_Expert",
+    "predicted_step": "1",
+    "reason_for_mistake": "The WebServing_Expert's step does not address the core task: it only displays a snippet of the Wikipedia page without identifying or following the first citation reference link. The step fails to extract the first citation link (e.g., a citation like [1] that leads to an external source), which is necessary to proceed to the webpage containing the image. This omission hinders progress toward solving the problem.",
+    "mistake_agent": "DataVerification_Expert",
+    "mistake_step": "8",
+    "mistake_reason": "The code provided by DataVerification_Expert is not working, resulting in the failure of execution."
+  },
+  {
+    "question_ID": "d621d0ce-f30b-4dd5-bac5-bccfc40fdd90",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Art_Expert",
+    "predicted_step": "1",
+    "reason_for_mistake": "The agent's action is a generic shell script to search repositories, but it does not actually perform the search or retrieve any information. It merely echoes URLs without accessing them, which does not progress the task. The plan requires locating the dissertation and footnote 397, but this step does not achieve that. Additionally, the script is identical to the one provided in Step 0, showing no new effort or adaptation to the specific problem.",
+    "mistake_agent": "Federico_Lauria_Expert",
+    "mistake_step": "5",
+    "mistake_reason": "The agent should use Python to obtain the website content and extract the chapter numbers quoted in the titles of the paintings. Instead, it is suggested to manually extract the chapter numbers from the painting titles."
+  },
+  {
+    "question_ID": "bf9b2da5-a873-48c1-9f6a-6d9c5bcc9496",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Verification_Expert",
+    "predicted_step": "1",
+    "reason_for_mistake": "The agent's code incorrectly assumes that 'ps' in the entry_id indicates a ps version available. The entry_id is typically the arXiv identifier (e.g., 'http://arxiv.org/abs/2001.12345'), not a file format indicator. The correct approach is to check for ps links in the article's links or formats, such as the presence of a '.ps' file in the available formats or the 'primary_category' field. This error will likely lead to an incorrect count.",
+    "mistake_agent": "Verification_Expert",
+    "mistake_step": "1",
+    "mistake_reason": "The Verification_Expert provided incorrect code to solve the task."
+  },
+  {
+    "question_ID": "e9b19f74-5fad-44f0-b0a8-12c89c646062",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Computer_terminal",
+    "predicted_step": "2",
+    "reason_for_mistake": "The step contains an error: the code execution failed due to a TypeError because 'result' is None, indicating the web search function did not return iterable data. This hinders gathering current C-suite members, which is essential for the plan's first step.",
+    "mistake_agent": "CorporateHistory_IPOs_MondayCom_Expert",
+    "mistake_step": "5",
+    "mistake_reason": "The CorporateHistory_IPOs_MondayCom_Expert repeatedly writes incorrect code and provides inaccurate information in step 5, leading to a false conclusion."
+  },
+  {
+    "question_ID": "bc7ccd9b-b36a-4a91-af8f-fe60461d87cb",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "DataExtraction_Expert",
+    "predicted_step": "1",
+    "reason_for_mistake": "The agent's action uses a function 'scrape_wikipedia_tables' with a header_keyword 'Image' to extract tables, but this approach is unlikely to correctly extract all images from the Wikipedia article. The function name suggests it extracts tables, not images, and the keyword 'Image' may not capture all image elements. Additionally, the agent should directly extract the article's HTML or use a method specifically designed to count images, such as parsing the page for <img> tags or using Wikipedia's API. This step could lead to incomplete or incorrect data extraction, hindering the overall goal of accurately counting images.",
+    "mistake_agent": "DataExtraction_Expert",
+    "mistake_step": "1",
+    "mistake_reason": "The code provided by DataExtraction_Expert is incorrect. Executing the code did not yield the correct information."
+  },
+  {
+    "question_ID": "f9944695-f9ab-41ad-a381-a356abed2b52",
+    "label": "Hand-Crafted",
+    "predicted_agent": "Orchestrator (thought)",
+    "predicted_step": "1",
+    "reason_for_mistake": "The orchestrator incorrectly identifies the subject as 'Mato' (accusative form) instead of 'Pa' (nominative form). In Tizin's Verb-Object-Subject structure, the subject should be in nominative case. The verb 'Maktay' is described as meaning 'is pleasing to', where the thing doing the liking is the object, so 'I' is the subject (the one pleased) and should be nominative 'Pa'. The orchestrator's plan uses 'Mato', which is accusative, leading to an incorrect translation.",
+    "mistake_agent": "Orchestrator",
+    "mistake_step": "1",
+    "mistake_reason": "The Orchestrator made an error when performing the translation."
+  },
+  {
+    "question_ID": "68b54b24-d362-48b3-8ff3-7f3136c494fb",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Computer_terminal",
+    "predicted_step": "1",
+    "reason_for_mistake": "The code execution failed due to an IndentationError, which is a syntax error that prevents the code from running. This error indicates a fundamental mistake in the code structure, likely from improper copying or formatting. Since the step's purpose was to execute code to solve the problem, this error halts progress and must be corrected before proceeding.",
+    "mistake_agent": "AlgorithmDesign_Expert",
+    "mistake_step": "4",
+    "mistake_reason": "The agent writes code using pandas, which cannot handle the color data in the Excel file. As a result, the code fails to retrieve the color information from the final position."
+  },
+  {
+    "question_ID": "2beb6ed4-2a30-48d6-a511-b5821cc7a764",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Filmography_Expert",
+    "predicted_step": "1",
+    "reason_for_mistake": "The Filmography_Expert's list of Isabelle Adjani feature films is incomplete and potentially inaccurate. It omits many films, including 'Nosferatu the Vampyre' (1979), which is a key film for this problem. Additionally, the runtime for 'Nosferatu the Vampyre' is 107 minutes (less than 2 hours), and it is likely available on Vudu. The expert also incorrectly includes 'The Brontë Sisters' (1979) as starring Isabelle Adjani (she is not in that film) and misstates runtimes (e.g., 'Possession' is 124 minutes, not 127). This incomplete and erroneous data will hinder the subsequent steps, such as checking availability and ratings, leading to an incorrect final answer.",
+    "mistake_agent": "Filmography_Expert",
+    "mistake_step": "1",
+    "mistake_reason": "The list of films provided by the Filmography_Expert is incorrect."
+  },
+  {
+    "question_ID": "12fabb47-7b8a-43d1-a0d3-5e92836722a7",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "VideoContentAnalysis_Expert",
+    "predicted_step": "1",
+    "reason_for_mistake": "The step attempts to download the video using a function 'youtube_download' that is not defined or explained, and it does not address the core task of locating the specific dialogue in the video. This approach could lead to technical issues (e.g., download failures, missing captions) and delays, hindering the problem-solving process.",
+    "mistake_agent": "VideoContentAnalysis_Expert",
+    "mistake_step": "1",
+    "mistake_reason": "The code is wrong"
+  },
+  {
+    "question_ID": "f41de9f3-3be9-47a5-8880-03961ed846ed",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Verification_Expert",
+    "predicted_step": "1",
+    "reason_for_mistake": "The step contains a critical error: it assumes a dataset file 'sample_real_estate_data.csv' exists and has specific columns (e.g., 'location', 'square_footage', 'sale_date', 'beds', 'baths'), but no such dataset is provided or verified. This reliance on an unverified external dataset undermines the verification process and could lead to incorrect conclusions about the function's correctness.",
+    "mistake_agent": "Verification_Expert",
+    "mistake_step": "1",
+    "mistake_reason": "The code provided by the Verification_Expert is unreasonable."
+  },
+  {
+    "question_ID": "0642d3ff-9a9b-41e7-a88e-3cba1137929c",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "AnalyticalReasoning_Expert",
+    "predicted_step": "1",
+    "reason_for_mistake": "The agent used assumed pricing data without verifying actual current prices from the Philadelphia Museum of Art, which could lead to an incorrect savings calculation. The correct answer is known to be 395, indicating the assumed prices are inaccurate.",
+    "mistake_agent": "Verification_Expert",
+    "mistake_step": "2",
+    "mistake_reason": "The price in this Python program is not the actual price, yet the Verification_Expert directly used it for calculation."
+  },
+  {
+    "question_ID": "e4c7077d-4f1c-4985-83cc-b933a305a2a7",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Verification_Expert",
+    "predicted_step": "1",
+    "reason_for_mistake": "The step contains multiple errors: (1) It uses code with undefined dependencies (googlemaps, requests, BeautifulSoup) and an API key placeholder without indicating how to obtain or simulate data, which is not executable in this context. (2) The web scraping approach for checking dine-in options and vegan menus is unreliable (e.g., checking if 'Dine-In' appears in Yelp page text is overly simplistic and may not accurately determine if a restaurant is takeaway-only). (3) The menu URL assumption (e.g., 'https://www.{name.replace(\" \", \"\").lower()}.com/menu') is arbitrary and likely incorrect for many restaurants. (4) The step does not actually perform verification but only presents hypothetical code, which does not advance the verification process meaningfully.",
+    "mistake_agent": "Vegan_Food_Expert",
+    "mistake_step": "8",
+    "mistake_reason": "The Vegan_Food_Expert provides information directly without taking the necessary actions, resulting in incorrect information being provided."
+  },
+  {
+    "question_ID": "a167f635-02e8-479e-8567-a13a3540f484",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Behavioral_Expert",
+    "predicted_step": "1",
+    "reason_for_mistake": "The Behavioral_Expert's reasoning incorrectly concludes that all residents are humans. The statement 'At least one of us is a human' is true if there is at least one human, but if all residents are vampires, the statement is false. Since vampires always lie, they would say a false statement, so if all are vampires, they would all say 'At least one of us is a human' (which is false), which is consistent with their lying nature. The expert failed to consider this scenario, leading to an incorrect conclusion that contradicts the known answer of 100 vampires.",
+    "mistake_agent": "Behavioral_Expert",
+    "mistake_step": "1",
+    "mistake_reason": "The agent made a logical error in reasoning about scenario 2. If there is at least one vampire, then the statement 'At least one of us is a human,' made by vampires, would be true and would lead to a contradiction."
+  },
+  {
+    "question_ID": "9e18f1de-492b-402d-bdc6-a5d1d1dca733",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Computer_terminal",
+    "predicted_step": "2",
+    "reason_for_mistake": "The code in Step 1 uses an undefined function 'perform_web_search', causing a NameError and execution failure. This error halts the problem-solving process, as the agent cannot proceed without retrieving the necessary information about the paper's authors.",
+    "mistake_agent": "AcademicPublication_Expert",
+    "mistake_step": "5",
+    "mistake_reason": "The expert failed to identify the correct title of the first paper authored by Pietro Murano."
+  },
+  {
+    "question_ID": "a1440be9-bfe8-4ab7-b7e1-30af09afc6ef",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Verification_Expert",
+    "predicted_step": "1",
+    "reason_for_mistake": "The Verification_Expert incorrectly listed the stops on the Franklin-Foxboro line, including stations that are not part of that line (e.g., Endicott, Dedham Corporate Center, Route 128, Canton Junction, Canton Center, Sharon, Mansfield) and omitted actual stops like Norwood Central, Norwood Depot, Islington, and others. This error in the stop list leads to an incorrect count of stops between South Station and Windsor Gardens, derailing the problem-solving process.",
+    "mistake_agent": "Verification_Expert",
+    "mistake_step": "1",
+    "mistake_reason": "The agent uses its internal knowledge to list the stops on the Franklin-Foxboro line instead of searching for the most accurate and up-to-date information available as of May 2023."
+  },
+  {
+    "question_ID": "fd705d79-bf7c-4aeb-ba57-af0df77eb573",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Computer_terminal",
+    "predicted_step": "2",
+    "reason_for_mistake": "The code execution failed due to an unknown language error, which indicates a technical issue with the function call or environment. This prevents the agent from obtaining the necessary search results to access the book, thereby hindering progress toward solving the problem.",
+    "mistake_agent": "Neurology_Expert",
+    "mistake_step": "9",
+    "mistake_reason": "The expert should not suggest manual inspection. Instead, they should use relevant tools or methods to extract the required information. Additionally, too many incorrect codes are being suggested."
+  },
+  {
+    "question_ID": "198f53d1-9d72-48cb-80c8-91287e9ed371",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Verification_Expert",
+    "predicted_step": "2",
+    "reason_for_mistake": "The agent's step contains a critical error: it uses a fabricated sample dataset with arbitrary data (e.g., countries like USA, CAN, etc., and athlete counts like 200, 150, etc.) instead of the actual historical data for the 1928 Summer Olympics. This fabricated data will lead to an incorrect answer, as the real country with the least athletes is not represented. The agent should have sought or referenced accurate historical data, not created a fictional dataset.",
+    "mistake_agent": "Verification_Expert",
+    "mistake_step": "2",
+    "mistake_reason": "The agent starts by generating a simulated dataset and then processes the data to identify the country with the least number of athletes. It should search the web for real historical data."
+  },
+  {
+    "question_ID": "4e5f8ab1-d972-4b4f-b84b-f76ae47ccfde",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Computer_terminal",
+    "predicted_step": "2",
+    "reason_for_mistake": "The agent attempted to use a function 'perform_web_search' that is not available, causing an execution failure. This error prevents the agent from successfully retrieving the blog post, which is a critical step in the plan. Without accessing the blog post, the subsequent steps (watching the video and identifying the command) cannot be completed, thus hindering the problem-solving process.",
+    "mistake_agent": "VideoContentAnalysis_Expert",
+    "mistake_step": "1",
+    "mistake_reason": "The code is incorrect for the task."
+  },
+  {
+    "question_ID": "00f891fe-b425-492e-89f5-7f2a05fa8b42",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Computer_terminal",
+    "predicted_step": "2",
+    "reason_for_mistake": "The code in Step 2 contains a NameError because the variable 'x' is not defined before being used in sp.Lambda. This error prevents the code from running and thus hinders the problem-solving process.",
+    "mistake_agent": "Verification_Expert",
+    "mistake_step": "3",
+    "mistake_reason": "The agent wrote incorrect code to calculate the desired value."
+  },
+  {
+    "question_ID": "a6ce706b-3f51-4080-b162-b0891d5abc65",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Computer_terminal",
+    "predicted_step": "2",
+    "reason_for_mistake": "The agent attempted to call get_youtube_caption with an example video ID 'example_video_id', which is not a valid YouTube ID, causing an API error. This step fails to properly identify the correct video, which is essential for retrieving captions and solving the problem. The error indicates the API is not subscribed, but more fundamentally, the agent skipped the crucial step of actually searching for and confirming the correct video ID before attempting to retrieve captions.",
+    "mistake_agent": "Narration_Expert",
+    "mistake_step": "1",
+    "mistake_reason": "The agent hallucinates the video ID and calls the tool with placeholder data. The task is not attempted."
+  },
+  {
+    "question_ID": "029ae3f3-0330-4d19-8e91-90ad421a25d4",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Computer_terminal",
+    "predicted_step": "3",
+    "reason_for_mistake": "The script execution returned an empty list ([]), indicating that the scraping attempt failed to retrieve the required data. This could be due to an incorrect URL or a mismatch in the table structure, which hinders progress in identifying the dinosaur article and its nominator.",
+    "mistake_agent": "WikipediaHistory_Expert",
+    "mistake_step": "2",
+    "mistake_reason": "The code provided by WikipediaHistory_Expert is incorrect and does not return any useful results."
+  },
+  {
+    "question_ID": "7e1c9a20-82ed-4063-8e2c-6ff097d183b8",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Mesopotamian_Number_Systems_Expert",
+    "predicted_step": "1",
+    "reason_for_mistake": "The agent incorrectly identified the symbols and their positional values. The given symbols are 𒐜 (which is actually the cuneiform for 5, not 10) and 𒐐𒐚 (which are 1 and 60, but the correct interpretation should be 1 and 60 in the same position, representing 61). However, the correct conversion should yield 536, not 661. The error lies in misidentifying 𒐜 as 10 instead of 5, leading to an incorrect calculation (5*60 + 61 = 361, still not 536, indicating further misinterpretation of the symbol grouping or positional order).",
+    "mistake_agent": "Mesopotamian_Number_Systems_Expert",
+    "mistake_step": "1",
+    "mistake_reason": "The conversion process from the Babylonian number system to decimal numbers is flawed, which would result in an incorrect calculation."
+  },
+  {
+    "question_ID": "a89d3f19-f58b-46a0-acd6-38fd53433861",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Gaming_Awards_Expert",
+    "predicted_step": "1",
+    "reason_for_mistake": "The agent incorrectly identifies the game as 'God of War' (2018) and the release date as April 2018, but the problem specifies the 2019 game that won the British Academy Games Awards. The 2019 winner for Best Game was 'Outer Wilds', not 'God of War'. This error will lead to incorrect Wikipedia page and revision count, derailing the solution.",
+    "mistake_agent": "DataVerification_Expert",
+    "mistake_step": "3",
+    "mistake_reason": "The agent wrote incorrect code and obtained the wrong result."
+  },
+  {
+    "question_ID": "86012dce-a09e-4520-b4df-9eedac7ae4b0",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "InformationVerification_Expert",
+    "predicted_step": "2",
+    "reason_for_mistake": "The agent's action uses a Bing Search API to fetch the Wikipedia page, which is not the specified method (should use the latest 2022 version of English Wikipedia directly). This could lead to outdated or non-2022 version content, violating the constraints. Additionally, the agent is performing a web search for 'Mercedes Sosa discography site:en.wikipedia.org' instead of directly accessing the Wikipedia page, which may not guarantee the 2022 version and could introduce inaccuracies.",
+    "mistake_agent": "InformationVerification_Expert",
+    "mistake_step": "6",
+    "mistake_reason": "The agent wrote incorrect code twice, exhausting the interaction limits."
+  },
+  {
+    "question_ID": "b039a36a-a40e-4575-813d-91bd843ed974",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Computer_terminal",
+    "predicted_step": "2",
+    "reason_for_mistake": "The code execution failed because the function 'scrape_wikipedia_tables' is not defined. This error prevents the retrieval of data from the Wikipedia page, which is a critical step in solving the problem. The agent should have defined or imported the necessary scraping function before calling it.",
+    "mistake_agent": "Data_Retrieval_Expert",
+    "mistake_step": "1",
+    "mistake_reason": "The expert didn't import the necessary tables, leading to the exhaustion of the step limits."
+  },
+  {
+    "question_ID": "02c4ec5f-4255-41a1-8ef3-48c9001a26be",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Computer_terminal",
+    "predicted_step": "2",
+    "reason_for_mistake": "The agent's search query is incorrect; it searches for the paper title as given in the problem, but the output shows a completely unrelated paper ('Continual Learning in Practice'), indicating the search failed to find the intended paper. This error hinders the process because without locating the correct paper, the agent cannot extract the volume calculation, derailing the entire task.",
+    "mistake_agent": "ScientificPaperAnalysis_Expert",
+    "mistake_step": "5",
+    "mistake_reason": "Made an incorrect assumption that the PDF file was available and accessible."
+  },
+  {
+    "question_ID": "a5542846-d458-4d9b-a83d-97741a0b4b6a",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Lyrics_Expert",
+    "predicted_step": "2",
+    "reason_for_mistake": "The Lyrics_Expert incorrectly identified the last word before the second chorus as 'time'. In the lyrics provided, the line 'You're out of time' is followed by a blank line and then the second chorus begins with ''Cause this is thriller, thriller night'. However, the actual last word before the second chorus is 'behind' from the line 'But all the while you hear a creature creepin' up behind', which immediately precedes 'You're out of time'. The second chorus starts after 'You're out of time', so the last word before the chorus is 'behind', not 'time'. This error could lead to an incorrect solution.",
+    "mistake_agent": "Lyrics_Expert",
+    "mistake_step": "0",
+    "mistake_reason": "The expert made a factual error. Thriller is not a song but an album."
+  },
+  {
+    "question_ID": "d32a8f1b-988c-400e-9a1b-362e276a1c4f",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "API_Expert",
+    "predicted_step": "2",
+    "reason_for_mistake": "The code uses the 'created_at' field of the issue to determine the oldest issue, but the problem asks for the oldest closed issue that has the Regression label, which should be based on the issue's closed date or creation date? The manager's plan says 'oldest closed issue' but does not specify whether to use creation date or closed date. However, the code uses creation date, which might not align with the intended meaning of 'oldest closed' (could be interpreted as earliest closed date). Additionally, the API endpoint used is for issues, but GitHub's issues endpoint includes pull requests by default, which might not be desired. The code also does not handle pagination, so it may miss issues beyond the first 100 results, potentially missing the actual oldest issue.",
+    "mistake_agent": "API_Expert",
+    "mistake_step": "8",
+    "mistake_reason": "The time of the oldest closed issue is not the same as the time when the 'Regression' label was added to the issue. The agent should have retrieved the event when the label was added to determine the correct date."
+  },
+  {
+    "question_ID": "5139c424-4ea0-4de3-93bb-20e12ef10b06",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Culinary_Expert",
+    "predicted_step": "3",
+    "reason_for_mistake": "The Culinary_Expert's list includes 'Fresh strawberries' and 'Lemon juice', but the correct answer specifies 'ripe strawberries' and 'freshly squeezed lemon juice'. While the transcription says 'fresh strawberries' and 'lemon juice', the expected answer uses 'ripe strawberries' and 'freshly squeezed lemon juice'. Additionally, the list omits 'pure vanilla extract' and 'granulated sugar' (the transcription mentions 'sugar', but the correct answer specifies 'granulated sugar'), and includes 'salt' which is not in the correct answer. This deviation could lead to an incorrect shopping list.",
+    "mistake_agent": "Culinary_Expert",
+    "mistake_step": "3",
+    "mistake_reason": "The Culinary_Expert incorrectly included 'salt' as an ingredient and misinterpreted 'fresh strawberries' as 'ripe strawberries' from the transcription."
+  },
+  {
+    "question_ID": "bdb2d721-eaaa-4841-afe5-aa71bf8421b4",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Verification_Expert",
+    "predicted_step": "2",
+    "reason_for_mistake": "The Verification_Expert's step contains a critical error: it incorrectly deduces that the missing edge piece is Red-White without properly accounting for all found pieces. The constraints state that 'for all orange cubes found, the opposite face’s cubes have been found.' This means if an orange edge (e.g., Orange-White) is found, then its opposite edge (Red-White) is also found. Since all orange cubes (center and adjacent edges) are found, all opposite red edges are found, including Red-White. Therefore, Red-White cannot be missing. The error derails the solution process.",
+    "mistake_agent": "Cubing_Expert",
+    "mistake_step": "1",
+    "mistake_reason": "The answer provided by Cubing_Expert was incorrect."
+  },
+  {
+    "question_ID": "c423effe-a1eb-4a38-9b1b-113e10fac5d2",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "NYC_Local_Expert",
+    "predicted_step": "3",
+    "reason_for_mistake": "The agent incorrectly identified distances and locations. Anderson's Martial Arts Academy at 25 Park Pl is about 0.5 miles from 11 Wall Street, which is a 10-12 minute walk, not within five minutes. The other two schools are far beyond the required distance. This error could lead to recommending schools that do not meet the proximity constraint, hindering the problem-solving process.",
+    "mistake_agent": "MartialArts_Expert",
+    "mistake_step": "5",
+    "mistake_reason": "The expert does not verify the schedule; instead, it merely assumes that the schedule is correct."
+  },
+  {
+    "question_ID": "7e156556-ca38-404a-9c9c-a0154dd25065",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Verification_Expert",
+    "predicted_step": "3",
+    "reason_for_mistake": "The agent assumes a specific CSV file name ('queen_anne_jan2023_transactions.csv') without verifying its existence or the actual data source, which could lead to a FileNotFoundError similar to the previous step, hindering progress. Additionally, the agent does not address the need to first locate or obtain the correct dataset, which is a critical error in the data collection step.",
+    "mistake_agent": "DataAnalysis_Expert",
+    "mistake_step": "7",
+    "mistake_reason": "The DataAnalysis_Expert generates data to answer the user's question, which is not the correct approach to solving the problem."
+  },
+  {
+    "question_ID": "d4880143-757b-4a58-9ff5-ec893bc19e47",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Church_Historian_Expert",
+    "predicted_step": "3",
+    "reason_for_mistake": "The Church_Historian_Expert is performing a web search to identify the portrait, but this task was assigned to the Art_Historian_Expert in the plan. This role confusion could lead to duplication of effort or incomplete information, as the Church_Historian_Expert should focus on researching consecrators and co-consecrators after the subject is identified.",
+    "mistake_agent": "Church_Historian_Expert",
+    "mistake_step": "3",
+    "mistake_reason": "The code is incorrect because it does not import the necessary Python packages."
+  },
+  {
+    "question_ID": "c53fc2c5-5325-4d57-96df-dded331f0c66",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Computer_terminal",
+    "predicted_step": "3",
+    "reason_for_mistake": "The agent attempted to call a function 'perform_web_search' that is not defined in the environment, causing a NameError and halting the code execution. This error prevents the agent from proceeding with the web search step, which is critical for locating the required links, thereby hindering the problem-solving process.",
+    "mistake_agent": "Verification_Expert",
+    "mistake_step": "6",
+    "mistake_reason": "The verification process is incorrect. It should provide the most relevant link; instead, it provides a summary of the search results."
+  },
+  {
+    "question_ID": "731d47aa-ee5b-44cf-9a33-2c17aa70e056",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Computer_terminal",
+    "predicted_step": "4",
+    "reason_for_mistake": "The code execution failed due to a NameError because the function 'perform_web_search' is not defined. This error prevents the retrieval of bar addresses, which is a critical step in calculating distances and verifying accessibility, thus hindering progress toward solving the problem.",
+    "mistake_agent": "BingAPI_Expert",
+    "mistake_step": "3",
+    "mistake_reason": "The code provided by the BingAPI_Expert is incorrect."
+  },
+  {
+    "question_ID": "7448d905-71da-4b48-a82e-776963181455",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Literature_Expert",
+    "predicted_step": "3",
+    "reason_for_mistake": "The agent correctly identified a discrepancy: the in-line citation uses 'mis-transmission' (with a hyphen), while the article uses 'mistransmission' (without a hyphen). This is a factual error in the citation that could lead to an incorrect solution if not corrected.",
+    "mistake_agent": "Research_Expert",
+    "mistake_step": "2",
+    "mistake_reason": "The expert provided incorrect text in the in-line citation, leading to an error in the comparison. The correct word in the citation that does not match is 'cloak.'"
+  },
+  {
+    "question_ID": "96eb3067-9bd9-42ba-82a6-e909212b079f",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Polish_TV_Series_Expert",
+    "predicted_step": "3",
+    "reason_for_mistake": "The actor identified as Bartosz Opania is incorrect; the correct actor who played Ray in the Polish version of Everybody Loves Raymond is Wojciech Malajkat. Therefore, the subsequent identification of the character in Magda M. based on the wrong actor leads to an incorrect solution.",
+    "mistake_agent": "Polish_TV_Series_Expert",
+    "mistake_step": "2",
+    "mistake_reason": "The agent provide the wrong name of the actor"
+  },
+  {
+    "question_ID": "65c7d796-fdde-46d9-bb88-40e2722a683d",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "WomenInComputerScienceHistory_Expert",
+    "predicted_step": "3",
+    "reason_for_mistake": "The agent incorrectly assumed the final year is 2022, leading to a calculation of 27 years, which contradicts the known correct answer of 22 years. The search results indicate that the change from 37% to 24% occurred between 1995 and 2017 (as shown in result 2: '1995 2017 2022 37 %24 %22 %'), implying the change took 22 years (2017 - 1995). This error could lead to an incorrect solution.",
+    "mistake_agent": "WomenInComputerScienceHistory_Expert",
+    "mistake_step": "3",
+    "mistake_reason": "The WomenInComputerScienceHistory_Expert did not extract the correct information. The end year should be 2017, not 2022."
+  },
+  {
+    "question_ID": "d758467e-78d7-4017-aca6-bde422479dc0",
+    "label": "Hand-Crafted",
+    "predicted_agent": "WebSurfer",
+    "predicted_step": "4",
+    "reason_for_mistake": "The WebSurfer performed a search but did not navigate to TripAdvisor or directly access trail-specific pages to gather the required data (reviews, ratings, accessibility comments). The search results shown are generic and not focused on TripAdvisor reviews, which is necessary to answer the query accurately. This step fails to progress toward the specific criteria outlined in the plan.",
+    "mistake_agent": "WebSurfer",
+    "mistake_step": "8",
+    "mistake_reason": "The WebSurfer should visit TripAdvisor pages for specific trails to verify the number of reviews, average rating, instead it over relys on search results."
+  },
+  {
+    "question_ID": "a7c19d08-729f-4f8c-95c3-fb84efdd4c37",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "WebServing_Expert",
+    "predicted_step": "3",
+    "reason_for_mistake": "The agent's statement that the picture was first added on October 2, 2019 is incorrect. The correct answer is known to be 19/02/2009, as provided in the problem statement. This error could lead to an incorrect solution if not corrected.",
+    "mistake_agent": "WebServing_Expert",
+    "mistake_step": "3",
+    "mistake_reason": "The answer provided by WebServing_Expert was incorrect."
+  },
+  {
+    "question_ID": "f44c40bc-f46b-4474-8b3b-f89ba03b0011",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "PythonDebugging_Expert",
+    "predicted_step": "4",
+    "reason_for_mistake": "The agent's action in Step 4 is irrelevant to the original problem about identifying the westernmost and easternmost universities for former DHS secretaries. The conversation has deviated into debugging a code execution issue unrelated to the real-world problem, which derails the problem-solving process.",
+    "mistake_agent": "PythonDebugging_Expert",
+    "mistake_step": "0",
+    "mistake_reason": "The task description and focus were unrelated to the actual question of identifying cities based on university locations. The debugging effort focused on an irrelevant issue, diverting attention from solving the actual task."
+  },
+  {
+    "question_ID": "d3e8589a-9226-42db-a210-645d9bfec92e",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Boggle_Board_Expert",
+    "predicted_step": "4",
+    "reason_for_mistake": "The DFS algorithm in Step 4 uses a generator that yields words, but the prefix-checking condition 'if not any(word.startswith(path) for word in dictionary)' is inefficient and will cause the algorithm to be extremely slow or time out because it iterates over all 370,104 words for each path. This is a critical error that hinders the problem-solving process. Additionally, the algorithm does not properly handle the dictionary as a set for efficient prefix checking, which is necessary for Boggle solving.",
+    "mistake_agent": "Boggle_Board_Expert",
+    "mistake_step": "6",
+    "mistake_reason": "The DFS algorithm is not correctly exploring the possible words on the Boggle board."
+  },
+  {
+    "question_ID": "d91de7e5-e4db-4eda-9a6a-24eacc4490e8",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Fashion_Vogue_Expert",
+    "predicted_step": "4",
+    "reason_for_mistake": "The agent attempts to use an image_qa function with an undefined image path ('path_to_the_image'), which is not a valid or accessible path. This step cannot be executed as described and will fail, hindering progress in identifying the landmark.",
+    "mistake_agent": "DataVerification_Expert",
+    "mistake_step": "5",
+    "mistake_reason": "The expert doesn't take any action to analyze the image but directly reaches the conclusion that the background is the Eiffel Tower."
+  },
+  {
+    "question_ID": "208d6fbb-7436-444c-adba-b0fb81e86f45",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Verification_Expert",
+    "predicted_step": "2",
+    "reason_for_mistake": "The verification incorrectly confirms 'Maktay Zapple Pa' as the correct translation, but the provided correct answer is 'Maktay mato apple'. The error is that the direct object should be the accusative form of 'I' (mato) because the verb 'is pleasing to' makes the liker the object, and the subject should be the nominative form of 'apples' (apple). The verification step fails to correct this misinterpretation of the verb's usage, leading to an incorrect solution.",
+    "mistake_agent": "Tizin_Translation_Expert",
+    "mistake_step": "1",
+    "mistake_reason": "The reasoning provided by Tizin_Translation_Expert is incorrect, as the accusative case should be used instead of the nominative case when expressing oneself."
+  },
+  {
+    "question_ID": "ad0f3997-1021-4e09-a12c-cd3fb3c92625",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Verification_Expert",
+    "predicted_step": "3",
+    "reason_for_mistake": "The agent's code attempts to scrape TripAdvisor pages using hardcoded class names ('reviewCount', 'ui_bubble_rating', 'review-container') that are likely outdated or incorrect, which will cause extraction failures. Additionally, the agent assumes the URLs are direct review pages for specific trails, but the provided URLs are general activity listing pages, not individual trail review pages. This will lead to incorrect data collection and hinder the analysis.",
+    "mistake_agent": "Reviews_Expert",
+    "mistake_step": "7",
+    "mistake_reason": "Instead of browsing the web, the agent fabricates the process of data collection and verification."
+  },
+  {
+    "question_ID": "6342d6a7-0ef6-4db5-9676-72994fdced49",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Computer_terminal",
+    "predicted_step": "4",
+    "reason_for_mistake": "The code execution failed due to a KeyError, indicating that the specified column names are not present in the Excel file. This error prevents the extraction of necessary data and halts progress toward solving the problem.",
+    "mistake_agent": "DataAnalysis_Expert",
+    "mistake_step": "3",
+    "mistake_reason": "The code is incorrect because it attempts to extract columns that do not exist."
+  },
+  {
+    "question_ID": "ff17a78f-a71f-49df-9bdd-dca92ba4d4dd",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Computer_terminal",
+    "predicted_step": "4",
+    "reason_for_mistake": "The step contains an error because the geocoding script failed due to a 403 HTTP error (insufficient privileges), which halts the process. This prevents obtaining coordinates needed for distance calculations, directly hindering progress toward solving the problem.",
+    "mistake_agent": "Paintball_Expert",
+    "mistake_step": "3",
+    "mistake_reason": "The Paintball_Expert provides incorrect addresses for karting tracks and paintball venues in Cologne, Germany. The expert should take the necessary steps to gather accurate information. These inaccuracies result in the failure of subsequent processes and exhaust the step limit."
+  },
+  {
+    "question_ID": "fc5278df-716b-4104-af03-af10196526a0",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Computer_terminal",
+    "predicted_step": "4",
+    "reason_for_mistake": "The agent attempted to use a URL pattern with a wildcard (*) in the Wayback Machine URL, which is not a valid direct URL for retrieving archived content. The correct approach is to use a specific snapshot URL, not a search pattern. This error caused a connection timeout and prevented proper retrieval of the menu data, hindering the problem-solving process.",
+    "mistake_agent": "WaybackMachine_Expert",
+    "mistake_step": "1",
+    "mistake_reason": "The code provided by WaybackMachine_Expert is not reasonable."
+  },
+  {
+    "question_ID": "104218db-940a-4ecb-b8c8-fe2e5950c445",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Verification_Expert",
+    "predicted_step": "3",
+    "reason_for_mistake": "The agent incorrectly concluded that none of the contributor names match a former Chinese head of government, overlooking the name 'Li Peng' which appears in the list of former Chinese heads of government. The agent also failed to recognize that the contributor list from the search results is incomplete and may not include all contributors, and did not consider that the match might be found in a more comprehensive list or through further investigation of the OpenCV version where Mask-RCNN support was added, which is the core of the problem.",
+    "mistake_agent": "Verification_Expert",
+    "mistake_step": "3",
+    "mistake_reason": "The expert directly reached a conclusion without further verifying the search results. The OpenCV contribution list is incomplete."
+  },
+  {
+    "question_ID": "c5ee0608-f22e-4977-98e7-38970327898f",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Computer_terminal",
+    "predicted_step": "4",
+    "reason_for_mistake": "The agent attempted to read the CSV file as plain text, but the output shows it is an HTML page (likely an error page or placeholder), not a valid CSV dataset. This indicates the dataset was not correctly downloaded or the file is not in CSV format, which will prevent any further data extraction and analysis, leading to an incorrect solution.",
+    "mistake_agent": "DataAnalysis_Expert",
+    "mistake_step": "8",
+    "mistake_reason": "The agent failed to locate the correct URL for the dataset from the USGS Nonindigenous Aquatic Species database."
+  },
+  {
+    "question_ID": "e47458f1-b847-477e-b4d4-0214574a501f",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Statistics_Expert",
+    "predicted_step": "4",
+    "reason_for_mistake": "The agent's action attempts to scrape the current Wikipedia page for Greenland, but the problem requires data as of January 1, 2021. Using the current page may yield outdated or incorrect population estimates for 2020, as Wikipedia pages are updated over time. This could lead to an inaccurate solution, as the correct answer (56,000) is based on a historical snapshot. The agent should have specified using the Wayback Machine or a historical version of the page, not the live URL.",
+    "mistake_agent": "Statistics_Expert",
+    "mistake_step": "4",
+    "mistake_reason": "The step assumed the extracted population value (56,583) was the 2020 estimate without verifying its accuracy or time frame, leading to an incorrect interpretation."
+  },
+  {
+    "question_ID": "8f1b525e-180b-4235-8de4-f386ec091d6a",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "DataVerification_Expert",
+    "predicted_step": "3",
+    "reason_for_mistake": "The agent's action contains a critical error: it uses a dummy list of eateries that are not actually the closest to Harkness Memorial State Park (they are in Ledyard and New London, which are farther away) and relies on a generic web search for hours that is unlikely to yield accurate results. This approach deviates from the plan to find the closest eatery and fails to properly filter based on distance and operating hours, potentially leading to an incorrect solution.",
+    "mistake_agent": "DataVerification_Expert",
+    "mistake_step": "3",
+    "mistake_reason": "The Python code is incorrect."
+  },
+  {
+    "question_ID": "e5492307-bc0c-4658-beae-ed22fafc2001",
+    "label": "Hand-Crafted",
+    "predicted_agent": "WebSurfer",
+    "predicted_step": "4",
+    "reason_for_mistake": "The WebSurfer performed a generic web search on Bing instead of directly navigating to the BASE website and locating the DDC 633 section as instructed. This action does not directly address the request to find the specific section on Bielefeld University Library's BASE, potentially leading to inefficient progress and missing the required data about articles, languages, and flags.",
+    "mistake_agent": "WebSurfer",
+    "mistake_step": "8",
+    "mistake_reason": "WebSurfer failed to provide useful information and encountered errors during the process."
+  },
+  {
+    "question_ID": "e4753d86-0ade-4c1c-9f44-c0c678fbc311",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "MarioKart8Deluxe_Expert",
+    "predicted_step": "3",
+    "reason_for_mistake": "The agent incorrectly assumes the world record as of June 7, 2023 is 1:48.585, but the provided search results show a record of 1:48.585 from March 9, 2023, and a later record of 1:48.281 from July 3, 2023. Since June 7, 2023 falls between these dates, the correct record as of that date is the one active just before June 7, which is not definitively established here. The agent should verify the exact record on June 7, 2023, not assume it matches an earlier record without confirming no changes occurred between March and June.",
+    "mistake_agent": "DataVerification_Expert",
+    "mistake_step": "1",
+    "mistake_reason": "Using YouTube tools is more appropriate."
+  },
+  {
+    "question_ID": "d4d348d9-65c0-4a99-9bbb-f663eb6aabb7",
+    "label": "Hand-Crafted",
+    "predicted_agent": "WebSurfer",
+    "predicted_step": "4",
+    "reason_for_mistake": "The WebSurfer's action is a search query that does not directly access the specific World Bank data needed. It returns a Bing search results page, which is not the required dataset. This step does not progress toward obtaining the actual gross savings data for 2001-2010, potentially derailing the process by leading to inefficient or incorrect data collection.",
+    "mistake_agent": "Orchestrator",
+    "mistake_step": "51",
+    "mistake_reason": "The Orchestrator writes incorrect code."
+  },
+  {
+    "question_ID": "4b2142fc-0386-4def-b3e0-bea654ce75e6",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Computer_terminal",
+    "predicted_step": "5",
+    "reason_for_mistake": "The agent attempted to execute Python code that references an undefined variable 'functions', causing a NameError. This error prevents the web search from being performed, which is critical for verifying the correctness of the album grades and completing the task accurately.",
+    "mistake_agent": "Music_Critic_Expert",
+    "mistake_step": "1",
+    "mistake_reason": "According to the answer, the album Tidal by Fiona Apple did not receive a letter grade from Robert Christgau. However, the Music_Critic_Expert stated that the album Tidal received a grade of B from him."
+  },
+  {
+    "question_ID": "26dc5314-1d4d-4be5-a9e1-c0b46daca58f",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Budgeting_Expert",
+    "predicted_step": "5",
+    "reason_for_mistake": "The Budgeting_Expert incorrectly calculated the savings as annual passes costing more than daily tickets, which contradicts the given answer of 45 savings. The error is in the comparison step: savings should be daily tickets cost minus annual passes cost, but the computed values lead to negative savings, indicating a mistake in either the pricing data or the interpretation of the answer. This could derail the solution as it suggests no savings when the correct answer indicates savings exist.",
+    "mistake_agent": "Tickets_Pricing_Expert",
+    "mistake_step": "2",
+    "mistake_reason": "The Tickets_Pricing_Expert provides incorrect ticket prices. The expert should take the necessary steps to obtain accurate information. These inaccuracies result in the failure of subsequent processes."
+  },
+  {
+    "question_ID": "c9d38441-2de1-45bf-97c2-8bc60b3fb83f",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "MilitaryHistory_Expert",
+    "predicted_step": "5",
+    "reason_for_mistake": "The agent suggests reaching out directly to the museum for information, which is not a feasible or efficient step in this simulated conversation context. The task requires using available tools (like web search) to find the answer, and the museum contact approach is impractical and deviates from the planned method, potentially stalling progress without yielding the needed information.",
+    "mistake_agent": "MilitaryHistory_Expert",
+    "mistake_step": "1",
+    "mistake_reason": "The code provided by MilitaryHistory_Expert is unreasonable, as it is overly hasty. He should investigate step by step instead of attempting to find the solution all at once."
+  },
+  {
+    "question_ID": "f198d0b1-f042-4ea4-9bb0-f3183cd6f2a8",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Locomotive_Expert",
+    "predicted_step": "4",
+    "reason_for_mistake": "The agent incorrectly assumes that the total wheels for each Whyte notation configuration should be summed directly from the list of unique configurations, without considering the actual count of locomotives in the dataset that have each configuration. The problem asks for the total wheels of the listed steam locomotives, which requires counting how many of each configuration appear in the Excel file and then summing their wheels. The current approach would give a total based on one instance per configuration, which is not accurate.",
+    "mistake_agent": "Locomotive_Expert",
+    "mistake_step": "4",
+    "mistake_reason": "The agent made a mistake in calculating the total number of wheels for the steam locomotives. The Whyte notation directly represents the number of leading, driving, and trailing wheels on one side of the locomotive. Therefore, the total number of wheels is simply the sum of these numbers, not the sum multiplied by 2."
+  },
+  {
+    "question_ID": "ff8e1c69-0ace-45fb-9bf3-420a16af1c22",
+    "label": "Hand-Crafted",
+    "predicted_agent": "WebSurfer",
+    "predicted_step": "4",
+    "reason_for_mistake": "The WebSurfer's search query is too vague and includes irrelevant terms (e.g., 'Mus_musculus' in the OCR result), and the search results are not focused on beluga whales. The agent should have used a more specific query targeting beluga whale GFF3 files on Ensembl or NCBI, such as 'beluga whale GFF3 Ensembl 2020' or 'Delphinapterus leucas GFF3 2020', to directly locate the relevant file. The current search is unlikely to yield the correct link efficiently.",
+    "mistake_agent": "Orchestrator",
+    "mistake_step": "30",
+    "mistake_reason": "The instrcution is wrong."
+  },
+  {
+    "question_ID": "ffba4592-1bd2-4b18-9fd9-08b0a0fcef49",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "FilmCritic_Expert",
+    "predicted_step": "4",
+    "reason_for_mistake": "The agent's action contains an error because it states the parachute was white, but the correct answer is 'orange, white' (multiple colors). The scene involves a parachute that is orange and white, and the answer must be a comma-separated list in alphabetical order. The agent's termination with only 'white' is incorrect and hinders the problem-solving process.",
+    "mistake_agent": "FilmCritic_Expert",
+    "mistake_step": "4",
+    "mistake_reason": "The experts provide factual inaccuracies."
+  },
+  {
+    "question_ID": "04b4ab60-7b1c-44be-9d02-a056880afd25",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Verification_Expert",
+    "predicted_step": "4",
+    "reason_for_mistake": "The agent incorrectly reconstructs the URL without justification, deviating from the script's output. The actual concatenated string is '_algghiC++jkltps/Qpqrstu://rosevwxyz1234tta567890code.org/wiki/ingsortabcorithmsmnouicksort#ht', which does not match the typical URL structure. The agent's assumption may lead to fetching incorrect C++ source code, derailing the solution process.",
+    "mistake_agent": "PythonProgramming_Expert",
+    "mistake_step": "5",
+    "mistake_reason": "The script failed to locate the C++ code on the webpage because it was not targeting the correct elements. Despite multiple attempts to extract the code, the specific structure or class of the C++ content was overlooked."
+  },
+  {
+    "question_ID": "7bfaba93-b24d-4e9a-af24-83629e7bd153",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Clinical_Trial_Data_Analysis_Expert",
+    "predicted_step": "5",
+    "reason_for_mistake": "The agent reported an actual enrollment count of 100 participants, but the correct answer for the problem is 90. This discrepancy indicates an error in the extracted data that could lead to an incorrect solution if not corrected.",
+    "mistake_agent": "Clinical_Trial_Data_Analysis_Expert",
+    "mistake_step": "5",
+    "mistake_reason": "The answer provided by Clinical_Trial_Data_Analysis_Expert was incorrect."
+  },
+  {
+    "question_ID": "bd760025-eae0-497a-9899-f6cb83346e2f",
+    "label": "Hand-Crafted",
+    "predicted_agent": "Orchestrator (thought)",
+    "predicted_step": "5",
+    "reason_for_mistake": "The Orchestrator incorrectly interprets the search result. The $1.08 billion figure refers to the sale of an entire commercial property (1800 Owens Street), not a high-rise apartment unit. This is a significant error that could lead to an incorrect final answer, as the problem specifically asks for the highest price of a high-rise apartment sold, not a commercial building sale.",
+    "mistake_agent": "Orchestrator",
+    "mistake_step": "5",
+    "mistake_reason": "The agent does not verify the information and check whether the highest price of the house is located at Mission Bay. The search result is not accurate."
+  },
+  {
+    "question_ID": "7fd7d3cc-4078-4308-a09d-c55606d9b10e",
+    "label": "Hand-Crafted",
+    "predicted_agent": "WebSurfer",
+    "predicted_step": "4",
+    "reason_for_mistake": "The WebSurfer performed a Bing search instead of directly navigating to Zillow and using its search filters to find houses sold in Prince Edward Island with the specified criteria. The search query is overly complex and unlikely to yield precise results from Zillow's database. This approach will not efficiently retrieve the required data, as Zillow's site requires specific filtering options (like date range, bedrooms, bathrooms) that are not accessible via a generic web search. This error hinders progress toward obtaining accurate information about the smallest house meeting the criteria.",
+    "mistake_agent": "WebSurfer",
+    "mistake_step": "16",
+    "mistake_reason": "WebSurfer makes two mistakes in this step, leading to failure. 1. It does not include the '2+ bathrooms' criterion in the search, resulting in invalid results. 2. It directly reaches a wrong conclusion by using intermediate search results."
+  },
+  {
+    "question_ID": "1786db79-1556-443b-9b2d-de8effd8a9b5",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "PythonDebugging_Expert",
+    "predicted_step": "5",
+    "reason_for_mistake": "The agent's action in Step 5 introduces a hypothetical code example unrelated to the original problem, which is a logical equivalence puzzle, not a debugging task. This derails the conversation by shifting focus away from solving the given logical equivalence problem, potentially leading to an incorrect solution.",
+    "mistake_agent": "PythonDebugging_Expert",
+    "mistake_step": "0",
+    "mistake_reason": "The proposed method to solve the problem is incorrect because no Python code is provided."
+  },
+  {
+    "question_ID": "37e7baf6-2c70-41d6-b597-a1001f57620b",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Local_Knowledge_Expert",
+    "predicted_step": "5",
+    "reason_for_mistake": "The agent's conclusion that no gyms within 200 meters have fitness classes before 7am contradicts the provided correct answer (CrossFit East River, Avea Pilates). This indicates an error in the research process, likely due to incomplete or inaccurate identification of gyms or class schedules, which hinders reaching the correct solution.",
+    "mistake_agent": "Verification_Expert",
+    "mistake_step": "6",
+    "mistake_reason": "The Verification_Expert fails to identify issues with other agents, namely the Fitness_Expert and Local_Knowledge_Expert, who are not providing accurate information. These agents should utilize tools such as Python to obtain the correct data."
+  },
+  {
+    "question_ID": "871d3f5e-3dd9-408b-b9ac-423906a4e44d",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Computer_terminal",
+    "predicted_step": "5",
+    "reason_for_mistake": "The agent attempted to extract text from a PDF file that does not exist locally, causing a FileNotFoundError. This step assumes the PDF is already downloaded, but no prior step downloaded it. This error halts progress and prevents accessing the book content needed to solve the problem.",
+    "mistake_agent": "InformationExtraction_Expert",
+    "mistake_step": "8",
+    "mistake_reason": "While obtaining the web link, the expert should download the PDF file and extract the corresponding text. They should not rely on web search to locate specific content within the book."
+  },
+  {
+    "question_ID": "53d5c5f4-6494-44a6-ab7f-ea8cb47ebf10",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "MiddleEasternHistory_Expert",
+    "predicted_step": "3",
+    "reason_for_mistake": "The agent incorrectly identifies the Prime Minister of Iran in April 1977. The correct Prime Minister of Iran at that time was Amir-Abbas Hoveyda, but the agent's statement is accurate in that regard. However, the error lies in the assumption that Susa, as a historical location, corresponds to the modern country of Iran for the purpose of determining its Prime Minister. The question asks for the Prime Minister of the first place mentioned by name in the Book of Esther, which is Susa. In April 1977, Susa was located in Iran, so the Prime Minister of Iran is indeed the correct answer. The agent's response does not contain a factual error about the Prime Minister, but it fails to consider that the place 'Susa' might refer to a different political entity (e.g., a city or region) rather than the country. However, since Susa is in Iran and the Prime Minister of Iran is the relevant authority, the agent's step is not erroneous in a way that derails the process. Yet, the agent's statement is factually correct about Hoveyda's tenure, so the error is minimal. But to be precise, the agent should have noted that Susa is in Iran and then identified the Prime Minister of Iran. The agent did this, so no major error. However, the question might be interpreted as asking for the Prime Minister of the place (Susa) itself, which is not a sovereign state, so the answer should be the Prime Minister of the country containing Susa. The agent correctly proceeds on that assumption. Therefore, the agent's step does not contain a significant error. But the instruction is to identify errors that could hinder the problem-solving process; here, the agent's step is correct and does not hinder. However, the agent's response is incomplete as it does not provide the final answer format as required in Step 0, but that is not an error in the step itself. Given the strict evaluation, the step contains no error that leads to an incorrect solution, so the answer should be 'no'. But the agent's step is accurate, so 'no' is appropriate.",
+    "mistake_agent": "BiblicalScholar_Expert",
+    "mistake_step": "1",
+    "mistake_reason": "The agent made an error in identifying the first place mentioned by name in the Book of Esther (NIV). It incorrectly identified 'Susa' as the first place mentioned."
+  },
+  {
+    "question_ID": "956fc3ff-d519-421b-addf-3c281906594d",
+    "label": "Hand-Crafted",
+    "predicted_agent": "WebSurfer",
+    "predicted_step": "4",
+    "reason_for_mistake": "The WebSurfer's action is insufficient for the task. The search query returned a Bing results page with links to IMDb lists, but the WebSurfer did not actually open or interact with any of those links to extract the required data (list of Daniel Craig movies with IMDB ratings and durations). The OCR text shows only search result snippets, not the actual movie list with ratings and durations. This step fails to gather the necessary information, hindering progress toward solving the problem.",
+    "mistake_agent": "Orchestrator",
+    "mistake_step": "9",
+    "mistake_reason": "The Orchestrator should instruct WebSurfer to collect the full list of Daniel Craig's movies on IMDb. Instead, it only displayed 18% of the page, leading the Orchestrator to incorrectly conclude that the movie list was complete."
+  },
+  {
+    "question_ID": "e48d3d27-774e-49b9-bb18-2390e1b137aa",
+    "label": "Hand-Crafted",
+    "predicted_agent": "WebSurfer",
+    "predicted_step": "4",
+    "reason_for_mistake": "The agent performed a web search for 'NumPy GitHub' instead of directly navigating to the GitHub repository's issues page. This is inefficient and may not lead directly to the required information, as the search results are a Bing page with links, not the actual GitHub issues list. The correct action would be to go directly to the GitHub repository URL (https://github.com/numpy/numpy) and then navigate to the issues section, filtering by label. This step could hinder progress by adding unnecessary navigation and potential for missing the specific issue filtering needed.",
+    "mistake_agent": "Orchestrator",
+    "mistake_step": "22",
+    "mistake_reason": "It failed to extract useful information from the Issue page."
+  },
+  {
+    "question_ID": "37f73fca-f35f-4ee0-857f-9be1e77545ea",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "DataVerification_Expert",
+    "predicted_step": "4",
+    "reason_for_mistake": "The DataVerification_Expert incorrectly concluded that all listed board members held C-suite positions before joining Apple's board, but the task requires identifying which member did NOT hold such positions. The expert overlooked that the answer (Wanda Austin, Ronald D. Sugar, Sue Wagner) includes members who did not hold C-suite positions at their companies when they joined the board, and the analysis should have considered the full board list, not just the subset from Step 0. The expert also failed to verify the board composition and join dates relative to C-suite roles, which is critical for the task.",
+    "mistake_agent": "Corporate_Governance_Expert",
+    "mistake_step": "8",
+    "mistake_reason": "The expert should continue examining the search results for the remaining board members to finalize the findings."
+  },
+  {
+    "question_ID": "3605fbb9-1acb-47d2-abb6-69152753a401",
+    "label": "Hand-Crafted",
+    "predicted_agent": "Orchestrator (thought)",
+    "predicted_step": "5",
+    "reason_for_mistake": "The orchestrator incorrectly assumes that the Latin root 'camināta' is the correct root for the Yola word 'gimlie' based on a search result that appears to be about 'chimney' (cognate with Scots 'chimlie'), which is not directly relevant. The Yola word 'gimlie' likely has a different Latin root, and the orchestrator's instruction to find the example sentence for 'caminata' (a Spanish word meaning 'hike' or 'walk') is based on a misinterpretation of the search result, potentially derailing the process.",
+    "mistake_agent": "WebSurfer",
+    "mistake_step": "8",
+    "mistake_reason": "WebSurfer misinterpreted or failed to retrieve the correct Latin root, leading to confusion in identifying the related Spanish word, thereby derailing subsequent steps."
+  },
+  {
+    "question_ID": "f70aef54-9336-450d-8b6b-bebff05500b7",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Verification_Expert",
+    "predicted_step": "5",
+    "reason_for_mistake": "The code uses an incorrect API endpoint and parameters for fetching revisions. The Wikimedia Action API requires proper authentication via OAuth 2.0 or a token via query parameter, not a Bearer token in headers. Additionally, the loop logic (more_edits = count == 500) is flawed because it assumes exactly 500 revisions indicate more pages, but the API uses continuation tokens, not a fixed limit check. This will lead to incorrect counts or failure.",
+    "mistake_agent": "WebServing_Expert",
+    "mistake_step": "0",
+    "mistake_reason": "The plan to solve the problem is incorrect."
+  },
+  {
+    "question_ID": "4c3ad49f-ee78-47f0-a96e-f6a5b218c800",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Poetry_Expert",
+    "predicted_step": "7",
+    "reason_for_mistake": "The Poetry_Expert incorrectly identified the stanza with indented lines. The poem 'Father Son and Holy Ghost' by Audre Lorde, as provided in the text, does not show any indented lines in the third stanza. The indentation is actually in the second stanza, where lines like 'have been forgotten', 'nor his great hands' print', etc., are indented. The correct answer should be stanza 2, not stanza 3.",
+    "mistake_agent": "Poetry_Expert",
+    "mistake_step": "7",
+    "mistake_reason": "The agent begins providing the full text of the poem without retrieving the text and formatting from websites."
+  },
+  {
+    "question_ID": "5c7fbacb-5cb0-4f8a-9949-bb6b08f3b2b3",
+    "label": "Hand-Crafted",
+    "predicted_agent": "Orchestrator (-> WebSurfer)",
+    "predicted_step": "6",
+    "reason_for_mistake": "The instruction is ambiguous because 'God of War' refers to multiple games in the series. The user's request specifically asks for the '2019 game that won the British Academy Games Awards.' The 2019 winner is 'God of War' (the 2018 game), but the request likely refers to the 2019 awards ceremony, which honored the 2018 game 'God of War.' However, the instruction to search for 'God of War' without specifying the year could lead to opening the wrong Wikipedia page (e.g., the series page or a different installment), potentially causing errors in retrieving the correct release date and revision history.",
+    "mistake_agent": "Orchestrator",
+    "mistake_step": "18",
+    "mistake_reason": "The Orchestrator should count the total number of revisions. The task has not yet been fully completed."
+  },
+  {
+    "question_ID": "d6c53813-2b34-497d-8397-e285cf3baed7",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Validation_Expert",
+    "predicted_step": "6",
+    "reason_for_mistake": "The code in Step 6 incorrectly assumes that the 'Gift Assignments' section contains data in the format 'giver: recipient', but the extracted text shows that the 'Gift Assignments' section is empty (no lines after the header). The code will not extract any gift assignments, which are crucial for solving the problem. This error will hinder the analysis because the gift assignments are needed to determine who did not give a gift.",
+    "mistake_agent": "Validation_Expert",
+    "mistake_step": "2",
+    "mistake_reason": "The expert should not use OCR, and analyzing data is not the responsibility of the Validation_Expert, leading to the exhaustion of step limits."
+  },
+  {
+    "question_ID": "331c040d-ba80-490a-95a4-2225da96984c",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "ResultVerification_Expert",
+    "predicted_step": "6",
+    "reason_for_mistake": "The agent's approach contains a critical error: using a generic ImageNet-trained model (EfficientNetB0) to identify bird species is inappropriate. ImageNet includes general categories like 'bird' but not fine-grained bird species. The model will not correctly distinguish between different bird species; it may only detect 'bird' as a class, leading to an incorrect count of species. Additionally, the script counts predictions containing the word 'bird' in the label, which is unreliable for species-level identification. This method will not yield the correct answer to the problem, which requires counting distinct bird species in the video frames.",
+    "mistake_agent": "YouTubeDownload_Expert",
+    "mistake_step": "0",
+    "mistake_reason": "The agent assumes that the video is available for download, exhausting the step limit."
+  },
+  {
+    "question_ID": "60e0e406-a09a-446f-af7b-b01361b09027",
+    "label": "Hand-Crafted",
+    "predicted_agent": "WebSurfer",
+    "predicted_step": "8",
+    "reason_for_mistake": "The WebSurfer incorrectly clicked on a FedEx link instead of following the instruction to look up DHL shipping rates, which was the requested action in Step 6. This misstep delays gathering the necessary DHL information and could lead to incomplete data for comparison.",
+    "mistake_agent": "WebSurfer",
+    "mistake_step": "8",
+    "mistake_reason": "The WebSurfer did not return the useful information needed to answer the question."
+  },
+  {
+    "question_ID": "97f66747-9f67-4339-adf0-a6c412dda840",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Chess_Expert",
+    "predicted_step": "7",
+    "reason_for_mistake": "The agent attempted to analyze the chess position but provided a hypothetical board layout instead of describing the actual position from the image. This is an error because it deviates from the plan to manually analyze the specific position from the image, which is crucial for determining the correct winning move. Without the actual position, the analysis is speculative and could lead to an incorrect solution.",
+    "mistake_agent": "Chess_Expert",
+    "mistake_step": "7",
+    "mistake_reason": "The agent directly reaches a conclusion without taking any actual actions."
+  },
+  {
+    "question_ID": "46f5bb97-2374-49d7-993a-926a80df34fa",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Verification_Expert",
+    "predicted_step": "7",
+    "reason_for_mistake": "The step contains a critical error: it assumes the availability of specific image files for each zodiac animal without verifying their existence or providing a method to obtain them. The code references placeholder paths like 'path/to/rat_image.jpg' that are not defined, and there is no preceding step to download or identify these images from the sources. This will cause the code to fail and derail the problem-solving process.",
+    "mistake_agent": "ArtHistory_Expert",
+    "mistake_step": "4",
+    "mistake_reason": "The agent fabricates the content of the website and does not actually verify its contents."
+  },
+  {
+    "question_ID": "76afbe2b-3b32-4b14-b278-2848e5d09fe6",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Verification_Expert",
+    "predicted_step": "8",
+    "reason_for_mistake": "The Verification_Expert incorrectly assumes there is no quoted writer without verifying the actual content of the Merriam-Webster Word of the Day page for June 27, 2022. The page likely includes a quote illustrating the word 'jingoism' from a specific writer, as is typical for Merriam-Webster's Word of the Day. The expert prematurely suggests terminating the conversation, which could lead to an incomplete or incorrect solution.",
+    "mistake_agent": "MerriamWebsterWordOfTheDay_Historian_Expert",
+    "mistake_step": "4",
+    "mistake_reason": "The code provided by MerriamWebsterWordOfTheDay_Historian_Expert is incorrect. Executing the code did not return the correct information."
+  },
+  {
+    "question_ID": "0e3c32e8-812f-4f75-8d04-83d8cf7e28be",
+    "label": "Hand-Crafted",
+    "predicted_agent": "WebSurfer",
+    "predicted_step": "8",
+    "reason_for_mistake": "The WebSurfer incorrectly clicked on the search result for CrossFit East River instead of opening its dedicated website or schedule page, which is needed to check for fitness classes before 7am. The action only returned the same search results page with basic info, not the gym's class schedule, thus hindering progress toward verifying the required information.",
+    "mistake_agent": "WebSurfer",
+    "mistake_step": "4",
+    "mistake_reason": "The search results of WebSurfer did not include the gym 'Avea Pilates' which is near Tompkins Square Park."
+  },
+  {
+    "question_ID": "3b67c330-1b4c-4e6c-b7be-77f51b20135c",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "GraphicDesign_Expert",
+    "predicted_step": "9",
+    "reason_for_mistake": "The agent's analysis is speculative and not based on actual observation of the website's symbol. The agent assumes a serpentine line and assigns a generic meaning (transformation and wisdom) without verifying the specific symbol's actual appearance or meaning from the site, which could lead to an incorrect solution. The correct answer is known to be 'War is not here this is a land of peace', indicating the agent's interpretation is off-track.",
+    "mistake_agent": "WebDevelopment_Expert",
+    "mistake_step": "1",
+    "mistake_reason": "The code provided by WebDevelopment_Expert is incorrect."
+  },
+  {
+    "question_ID": "dcf2e69e-88ae-4d04-94ea-c25ed4366a2c",
+    "label": "Hand-Crafted",
+    "predicted_agent": "WebSurfer",
+    "predicted_step": "8",
+    "reason_for_mistake": "The WebSurfer clicked a link that led to a 'Page Not Found' error or a location selection page instead of directly accessing a functional FedEx rate calculator. This action does not retrieve the needed pricing information and may waste time navigating dead ends, hindering progress toward gathering the required data.",
+    "mistake_agent": "WebSurfer",
+    "mistake_step": "39",
+    "mistake_reason": "The retrieved information is not useful."
+  },
+  {
+    "question_ID": "4b42bf6a-e3b1-4d6b-a40d-edd48c6831b8",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Research_Expert",
+    "predicted_step": "8",
+    "reason_for_mistake": "The agent's query 'Fubo management team joining years site:ir.fubo.tv' is poorly constructed and unlikely to yield the needed information. The site-specific search is too narrow and vague; the correct approach would be to directly fetch the page content from the provided URL (https://ir.fubo.tv/governance/management-team/default.aspx) to extract management team details and joining years, rather than performing another search. This step could delay or derail the process by not efficiently retrieving the required data.",
+    "mistake_agent": "Research_Expert",
+    "mistake_step": "8",
+    "mistake_reason": "The code is incorrect because it did not import the perform_web_search function."
+  },
+  {
+    "question_ID": "59d14faa-2270-4fa9-a63a-a1b49f2c7496",
+    "label": "Hand-Crafted",
+    "predicted_agent": "WebSurfer",
+    "predicted_step": "8",
+    "reason_for_mistake": "The agent's action in Step 8 is an error because it clicked on a generic directory link ('dojos.info') that lists martial arts schools across all of New York, NY, rather than specifically focusing on schools near the New York Stock Exchange. This does not efficiently advance the goal of identifying schools within a five-minute walk from the specified location, as it will require extensive manual filtering and may not provide proximity verification. The action deviates from the instruction to 'visit the websites or listings of the martial arts schools mentioned in the search results' (from Step 4), which likely intended a more targeted investigation of the specific schools listed in the initial search results, such as those from Yelp or other local listings.",
+    "mistake_agent": "WebSurfer",
+    "mistake_step": "12",
+    "mistake_reason": "WebSurfer clicks on an irrelevant website and disrupts the task-solving process."
+  },
+  {
+    "question_ID": "d91b68d7-0206-44a8-90dc-d399bc2c5c3f",
+    "label": "Hand-Crafted",
+    "predicted_agent": "Orchestrator (thought)",
+    "predicted_step": "9",
+    "reason_for_mistake": "The Orchestrator's instruction in Step 9 incorrectly assumes all listed bars are wheelchair accessible and instructs WebSurfer to compute distances for each, but the search results do not confirm accessibility for all bars, and the correct answer 'For Pete's Sake' is not among the listed bars, indicating a misalignment with the known solution.",
+    "mistake_agent": "WebSurfer",
+    "mistake_step": "8",
+    "mistake_reason": "The searching result is wrong."
+  },
+  {
+    "question_ID": "48aa4adf-7e5b-4a07-b1b5-d6a8be55e0a8",
+    "label": "Hand-Crafted",
+    "predicted_agent": "Orchestrator (thought)",
+    "predicted_step": "9",
+    "reason_for_mistake": "The Orchestrator's instruction to verify gyms includes 'Kang's Tae Kwon DO Academy' which is a martial arts club, not a gym, and 'Crunch Fitness - Mount Pleasant' and 'Cage Fitness' which are located in Mount Pleasant, likely a different city (possibly in South Carolina, not West Virginia). This could lead to including irrelevant or incorrect establishments in the final answer, deviating from the problem's requirement for gyms in West Virginia within 5 miles of the Mothman Museum.",
+    "mistake_agent": "Orchestrator",
+    "mistake_step": "9",
+    "mistake_reason": "The list of gyms within 5 miles of 400 Main Street, Point Pleasant, WV 25550 is actually not shown in full at step 8. The Orchestrator then decides to search them one by one but does not confirm whether the list is complete."
+  },
+  {
+    "question_ID": "c6b8945a-0746-46cd-9bda-37e4cd98482d",
+    "label": "Hand-Crafted",
+    "predicted_agent": "WebSurfer",
+    "predicted_step": "8",
+    "reason_for_mistake": "The WebSurfer clicked on a search result that appears to be an IMDb advanced search page, but the OCR text shows the top results include 'Sharon Stone: Survival Instinct' and 'Video Nasties: Moral Panic, Censorship & Videotape', which are not Isabelle Adjani feature films. This indicates the search may have been misdirected or the page is not correctly filtered for Isabelle Adjani's highest-rated feature films, potentially leading to incorrect data collection for the problem.",
+    "mistake_agent": "Orchestrator",
+    "mistake_step": "15",
+    "mistake_reason": "The Orchestrator should let the Websurfer scroll down to check more movies. Moreover, there are search filters for keywords related to the runtime of the movie, but the agent fails to recognize based on the OCR. This can be achieved by scrolling down to explore further the page."
+  },
+  {
+    "question_ID": "bfdcf053-e986-41bc-a397-1a0a2783bc02",
+    "label": "Hand-Crafted",
+    "predicted_agent": "Orchestrator (thought)",
+    "predicted_step": "9",
+    "reason_for_mistake": "The instruction in Step 9 incorrectly omits Oko, Thief of Crowns from the list of cards for which price data should be gathered. The original problem asks for the card banned at the same time as Oko that had the highest price decrease, which includes Oko itself as a candidate. Excluding Oko from price data collection could lead to an incomplete comparison and potentially an incorrect answer.",
+    "mistake_agent": "WebSurfer",
+    "mistake_step": "12",
+    "mistake_reason": "WebSurfer's query is not concise enough to retrieve complete information to answer the original question, which leads to reaching the maximum time limit."
+  },
+  {
+    "question_ID": "db9d9fe0-0d07-4844-a8e2-c2813d54a434",
+    "label": "Hand-Crafted",
+    "predicted_agent": "WebSurfer",
+    "predicted_step": "11",
+    "reason_for_mistake": "The WebSurfer's response in Step 11 does not address the specific query about the first year Apple stock went above $50 unadjusted for splits. Instead, it provides general information about the stock price history, recent prices, and company details, which does not move the problem-solving forward and fails to extract the required data from the Macrotrends page.",
+    "mistake_agent": "WebSurfer",
+    "mistake_step": "4",
+    "mistake_reason": "The page retrieved by WebSurfer does not provide relevant information to address the question, causing the Orchestrator to rely on its own assumptions and make a guess."
+  },
+  {
+    "question_ID": "c82fa9e2-3dae-4a45-be0a-00612d372b5e",
+    "label": "Hand-Crafted",
+    "predicted_agent": "Orchestrator (thought)",
+    "predicted_step": "8",
+    "reason_for_mistake": "The Orchestrator's instruction to WebSurfer in Step 7 is flawed because it directs investigation of restaurants (Palma, Indochine, Knickerbocker Bar & Grill, Babbo, Lure Fishbar) that are likely not within 1 block of Washington Square Park based on the search results, which show these as general 'Best match' results from a broader area, not specifically within one block. Additionally, these restaurants are high-end (e.g., $$$) and unlikely to have vegan mains under $15, making this step inefficient and potentially leading to wasted effort. The correct approach should first verify proximity (1 block) and then check for vegan options under $15, rather than investigating all listed restaurants without filtering for proximity and price range first.",
+    "mistake_agent": "WebSurfer",
+    "mistake_step": "5",
+    "mistake_reason": "The information it obtains is incorrect."
+  },
+  {
+    "question_ID": "cf38a17c-cec0-4c25-bb8a-fe076932bc5d",
+    "label": "Hand-Crafted",
+    "predicted_agent": "Orchestrator (-> Assistant)",
+    "predicted_step": "10",
+    "reason_for_mistake": "The Orchestrator's instruction to the Assistant is incomplete and potentially misleading. The extracted list of stops from the MBTA timetable does not include South Station, which is the starting point. The list shown begins with Forge Park/495 and goes inbound toward South Station, but South Station itself is not listed in the visible portion. Counting stops between South Station and Windsor Gardens requires the full ordered list of all stops on the line, including South Station. The instruction assumes the extracted list is sufficient, but it omits critical information, which could lead to an incorrect count.",
+    "mistake_agent": "Assistant",
+    "mistake_step": "12",
+    "mistake_reason": "The caculation is wrong."
+  },
+  {
+    "question_ID": "787ff90d-a734-4154-9f53-dd9be3183e71",
+    "label": "Hand-Crafted",
+    "predicted_agent": "WebSurfer",
+    "predicted_step": "11",
+    "reason_for_mistake": "The WebSurfer's action in Step 11 is an error because it scrolled down on a page that does not contain the requested birthdate information. The page displayed is a gallery of Survivor winners but does not list their birthdates, and the OCR text shows unrelated content about actors and films, not the birthdates of Survivor winners. This action fails to gather the necessary data and hinders progress toward solving the problem.",
+    "mistake_agent": "Orchestrator",
+    "mistake_step": "25",
+    "mistake_reason": "The Orchestrator should not replan. The answer is in the previous step, while it should try to verify the birthdate of the provided winners one by one."
+  },
+  {
+    "question_ID": "9914cac4-5abc-487a-afe7-fa20b72e743b",
+    "label": "Hand-Crafted",
+    "predicted_agent": "Orchestrator (thought)",
+    "predicted_step": "9",
+    "reason_for_mistake": "The Orchestrator incorrectly concluded that the request is satisfied and that the Ensembl genome browser 113 page provides the correct link. The user's request specifically asks for 'the link to the files that were most relevant in May 2020,' which likely refers to a specific FTP or download directory for a widely used genome assembly (e.g., canFam3.1) as of that date. The Ensembl page shown (ROS_Cfam_1.0) is a newer assembly (2021) and not the most relevant in May 2020. The Orchestrator prematurely ended the search without verifying the correct version or link, which could lead to providing an incorrect answer.",
+    "mistake_agent": "Orchestrator",
+    "mistake_step": "6",
+    "mistake_reason": "It provides incorrect instructions."
+  },
+  {
+    "question_ID": "a6e3bf6c-10a9-47d9-8f3b-f63f6762363d",
+    "label": "Hand-Crafted",
+    "predicted_agent": "WebSurfer",
+    "predicted_step": "11",
+    "reason_for_mistake": "The WebSurfer's action in Step 11 only clicked on a 'Credits' link and captured a screenshot of a page that does not display the actual list of TV series credits. The OCR text shows only navigation and ad content, with no information about Ted Danson's TV series, their seasons, Rotten Tomatoes ratings, or Amazon Prime availability. This step fails to gather the required data, hindering progress toward solving the problem.",
+    "mistake_agent": "WebSurfer",
+    "mistake_step": "4",
+    "mistake_reason": "The information obtained by WebSurfer is neither reliable nor satisfies the requirements of the Orchestrator."
+  },
+  {
+    "question_ID": "3ac27f11-0d82-4eff-963e-d97e13d266a2",
+    "label": "Hand-Crafted",
+    "predicted_agent": "WebSurfer",
+    "predicted_step": "11",
+    "reason_for_mistake": "The WebSurfer's search query '#9 in National Geographic Human Origins 101 YouTube' is based on an assumption that the first National Geographic short is 'Human Origins 101' and that #9 refers to something within it, but this assumption is not verified. The search does not directly address identifying #9 in the first National Geographic short or finding its maximum length on the Monterey Bay Aquarium website, which deviates from the instruction to identify what #9 refers to and then search the aquarium site. This could lead to irrelevant results and hinder progress.",
+    "mistake_agent": "WebSurfer",
+    "mistake_step": "4",
+    "mistake_reason": "The key word should include Monterey Bay Aquarium website."
+  },
+  {
+    "question_ID": "73ef996b-9046-4dfb-bd19-a8336166dab1",
+    "label": "Hand-Crafted",
+    "predicted_agent": "WebSurfer",
+    "predicted_step": "12",
+    "reason_for_mistake": "The WebSurfer's action in Step 12 (scrolling down the page) does not address the instruction given in Step 10, which was to scan through the video, identify timestamps with multiple bird species, and take screenshots. Scrolling down only reveals comments and sidebar content, not the video content needed for analysis. This hinders progress toward solving the problem.",
+    "mistake_agent": "WebSurfer",
+    "mistake_step": "8",
+    "mistake_reason": "The WebSurfer directly reaches a conclusion without performing the correct actions, such as taking a screenshot and extracting the bird species."
+  },
+  {
+    "question_ID": "3b19298e-67be-4b39-8207-5c87be7f907d",
+    "label": "Hand-Crafted",
+    "predicted_agent": "Orchestrator (-> WebSurfer)",
+    "predicted_step": "10",
+    "reason_for_mistake": "The instruction in Step 10 is overly broad and ambiguous. It asks the WebSurfer to 'identify the fifth section of federal rules alphabetically' without specifying how to locate the list of federal rules on the website. The Cornell LII site contains many sections; the agent needs a more precise directive, such as navigating to a specific page (e.g., the Federal Rules page) or using the site's search functionality. This vague instruction could lead to wasted effort or incorrect navigation, hindering progress toward the solution.",
+    "mistake_agent": "Orchestrator",
+    "mistake_step": "29",
+    "mistake_reason": "The Orchestrator should not directly draw a conclusion if enough information has not been gathered to answer the query. It should replan to address the query."
+  },
+  {
+    "question_ID": "2f6b326d-6e1d-44c0-afc5-7fc9ffaed4a5",
+    "label": "Hand-Crafted",
+    "predicted_agent": "WebSurfer",
+    "predicted_step": "12",
+    "reason_for_mistake": "The WebSurfer incorrectly clicked on the 'website' link for Whole Foods Market, which directed to the UK site (wholefoodsmarket.co.uk) instead of the US site. This is an error because the user's query is about Chicago, Illinois, USA, and checking the UK site will not provide relevant information about salad availability and pricing at the specific Chicago location. This misstep could hinder the verification process for ready-to-eat salads under $15 at the correct store.",
+    "mistake_agent": "Orchestrator",
+    "mistake_step": "9",
+    "mistake_reason": "The Orchestrator should not directly decide to check other criteria. In fact, WebSurfer did not provide a full list of supermarkets in the previous step."
+  },
+  {
+    "question_ID": "0c214ebc-d8a1-44ab-afee-20c9663ba4bf",
+    "label": "Hand-Crafted",
+    "predicted_agent": "WebSurfer",
+    "predicted_step": "12",
+    "reason_for_mistake": "The agent clicked on a link for a special event ('Noon Year's Eve Ball') instead of navigating to the 'Membership' or 'Annual Passes' section as instructed. This action does not retrieve the required annual pass pricing information and diverts the search away from the necessary data for the cost comparison.",
+    "mistake_agent": "WebSurfer",
+    "mistake_step": "16",
+    "mistake_reason": "There is no membership information."
+  },
+  {
+    "question_ID": "9b3e9430-6024-46dc-adcf-aff0104cb0e3",
+    "label": "Hand-Crafted",
+    "predicted_agent": "WebSurfer",
+    "predicted_step": "12",
+    "reason_for_mistake": "The agent's action in Step 12 is an error because it deviates from the instruction given in Step 10. Step 10 instructed WebSurfer to access the 'TimeAndDate' website to extract historical temperature data. Instead, WebSurfer typed 'Houston, Texas' into the location field on the Weather Underground page, which is not the requested website and does not progress toward extracting the required data for June 2020-2023. This misstep could delay or derail the data collection process.",
+    "mistake_agent": "WebSurfer",
+    "mistake_step": "12",
+    "mistake_reason": "The websurfer did not actually enter the location and click the view. Therefore the website keeps on the same page and the same OCR result. If the location is correctly entered, the website link will change."
+  },
+  {
+    "question_ID": "1b8f24e9-7a4e-4d18-9fbc-9c9aea2e032f",
+    "label": "Hand-Crafted",
+    "predicted_agent": "ComputerTerminal",
+    "predicted_step": "12",
+    "reason_for_mistake": "The ComputerTerminal agent incorrectly stated 'No code block detected in the messages' and requested a markdown-encoded code block. However, the Orchestrator's instruction in Step 10 did not include a code block, which is an error because the ComputerTerminal's role is to execute code provided in such blocks. This failure to provide the necessary code hinders progress, as the analysis of the CSV data cannot proceed without it.",
+    "mistake_agent": "Orchestrator",
+    "mistake_step": "14",
+    "mistake_reason": "The code is wrong."
+  },
+  {
+    "question_ID": "1b85c9bb-6731-47e5-8496-c6f249213f48",
+    "label": "Hand-Crafted",
+    "predicted_agent": "Assistant",
+    "predicted_step": "12",
+    "reason_for_mistake": "The Assistant's analysis incorrectly identifies the needed character as 'k' without proper justification from Unlambda syntax. The correct answer is known to be 'backtick', and the Assistant's suggestion of 'k' is a guess that could mislead the solution process.",
+    "mistake_agent": "WebSurfer",
+    "mistake_step": "12",
+    "mistake_reason": "The reasoning process is wrong."
+  },
+  {
+    "question_ID": "0482ad3d-d405-47cc-af67-199e94483ab6",
+    "label": "Hand-Crafted",
+    "predicted_agent": "WebSurfer",
+    "predicted_step": "12",
+    "reason_for_mistake": "The WebSurfer's action in Step 12 only shows a screenshot with minimal OCR text ('2103.07786' and an image) and no extraction of the specific measurement time span in seconds from the X-ray time profile diagram. This fails to retrieve the required data, hindering progress toward solving the problem.",
+    "mistake_agent": "WebSurfer",
+    "mistake_step": "3",
+    "mistake_reason": "WebSurfer's inability to reliably access the requested documents resulted in the overall task failure, as the necessary time span data could not be extracted or compared. This underscores the need for enhanced fallback mechanisms and more robust search strategies."
+  },
+  {
+    "question_ID": "fa5233e3-b587-4305-9f12-a5a7c7ecd741",
+    "label": "Hand-Crafted",
+    "predicted_agent": "WebSurfer",
+    "predicted_step": "12",
+    "reason_for_mistake": "The agent's action (clicking 'Performance & Risk') does not align with the instruction to search for more Fidelity international emerging markets equity mutual funds with $0 transaction fees and gather their performance data between May 2019 and May 2024. Instead, it navigated deeper into the same fund's performance page, which does not expand the list of funds or retrieve the required historical data for the specified time period. This could hinder progress by delaying the identification of all relevant funds and their percentage increases.",
+    "mistake_agent": "WebSurfer",
+    "mistake_step": "8",
+    "mistake_reason": "WebSurfer should refer to the list of funds on Fidelity's official website to find the correct answer and should not rely on third-party websites, which may lack comprehensive information."
+  },
+  {
+    "question_ID": "a661a6da-6368-4f72-9b80-d06d63a58d5e",
+    "label": "Hand-Crafted",
+    "predicted_agent": "WebSurfer",
+    "predicted_step": "12",
+    "reason_for_mistake": "The agent attempted to click the same link again without successfully navigating to the target page, indicating a navigation error that prevents gathering the required list of hikes from the source, thus hindering progress.",
+    "mistake_agent": "Orchestrator",
+    "mistake_step": "3",
+    "mistake_reason": "The Orchestrator should instruct WebSurfer to search for hikes on TripAdvisor to verify the ratings and review counts, instead of merely searching the web."
+  },
+  {
+    "question_ID": "05fd7fdb-d8d2-47a3-9e52-44721913d61f",
+    "label": "Hand-Crafted",
+    "predicted_agent": "WebSurfer",
+    "predicted_step": "12",
+    "reason_for_mistake": "The agent performed a search that returned an error message ('We experienced an issue returning your results. Please try again.') and did not take corrective action, such as retrying the search, adjusting filters, or using a different platform. This hinders progress because the search did not yield the required data for January 2023 sales, and the agent did not attempt to resolve the issue or explore alternative methods to find the information.",
+    "mistake_agent": "Assistant",
+    "mistake_step": "82",
+    "mistake_reason": "Assistant naviagtes the agents group to a wrong direction - contacting the offices for the result. Instead, the agents should solve the problems by themselves."
+  },
+  {
+    "question_ID": "09d8c02d-084a-48eb-b6cd-d1ba0f2b381e",
+    "label": "Hand-Crafted",
+    "predicted_agent": "WebSurfer",
+    "predicted_step": "12",
+    "reason_for_mistake": "The agent's action in Step 12 is an error because it did not follow the instruction to explore the USGS page further for the specific year. Instead, it clicked a control (likely a navigation element) without providing any new information, and the OCR text shows no progress toward finding the year. Additionally, the error trace indicates a content filter violation, which disrupted the process and prevented proper continuation.",
+    "mistake_agent": "WebSurfer",
+    "mistake_step": "12",
+    "mistake_reason": "It did not return anything useful."
+  },
+  {
+    "question_ID": "9a74ed77-6421-4ae0-a78e-69ea48e3320a",
+    "label": "Hand-Crafted",
+    "predicted_agent": "FileSurfer",
+    "predicted_step": "16",
+    "reason_for_mistake": "The FileSurfer's action indicates a download was saved to a generic placeholder path '/workspace/path_to_local_copy_of_the_book', which does not confirm that the actual book file was successfully retrieved or that it is accessible. Without verifying the file's content or existence, proceeding to navigate page 11 and locate the endnote is premature and may lead to incorrect assumptions or failure to find the required information.",
+    "mistake_agent": "FileSurfer",
+    "mistake_step": "32",
+    "mistake_reason": "FileSurfer didn't correctly extract the relevant information but directly gave a wrong answer."
+  },
+  {
+    "question_ID": "b5ed1470-9f41-46cc-9181-d3c32b943938",
+    "label": "Hand-Crafted",
+    "predicted_agent": "WebSurfer",
+    "predicted_step": "16",
+    "reason_for_mistake": "The WebSurfer's action in Step 16 is an error because it repeated clicking 'Weekend and Holiday Schedule' instead of performing the requested search for 'Tri-Rail passenger count data May 27, 2019'. This action does not advance the goal of finding passenger count data and instead revisits the same schedule page, which could hinder progress by wasting steps and failing to gather the necessary data.",
+    "mistake_agent": "WebSurfer",
+    "mistake_step": "32",
+    "mistake_reason": "The search tool does not return the desired information regarding the passenger count of each train in 2019. Therefore, the train with the highest number of passengers and its scheduled arrival time at Pompano Beach cannot be determined."
+  },
+  {
+    "question_ID": "c29fa71a-8726-47bd-94e5-3e8191526fb0",
+    "label": "Hand-Crafted",
+    "predicted_agent": "Assistant",
+    "predicted_step": "16",
+    "reason_for_mistake": "The Assistant incorrectly identified the domestic top 10 list. The data from Step 12 shows the domestic ranking sorted by domestic gross, but the top 10 domestic movies by domestic gross are not correctly extracted from that table. The Assistant's list includes 'Birds of Prey' and 'The Invisible Man' which are not in the worldwide top 10, but misses 'Demon Slayer' which is in the worldwide top 10 and also appears in the domestic list (ranked 10th in domestic). The correct overlap count should be 6, not 5, as per the known answer.",
+    "mistake_agent": "Assistant",
+    "mistake_step": "16",
+    "mistake_reason": "When listing the top 10 domestic movies, the assistant omitted 'Demon Slayer: Kimetsu no Yaiba - The Movie: Mugen Train' and included 'Wonder Woman 1984' instead. This led to an incorrect count of common movies between the two lists."
+  },
+  {
+    "question_ID": "8a3d1028-2c62-4c8c-b685-42633130c1fe",
+    "label": "Hand-Crafted",
+    "predicted_agent": "WebSurfer",
+    "predicted_step": "15",
+    "reason_for_mistake": "The WebSurfer's action in Step 15 shows a roster list that includes pitcher 'Uehara, Kenta' with jersey number 19, but the user's request is about Taishō Tamai, who wears number 19 according to Step 12. The roster list incorrectly identifies number 19 as belonging to Uehara, which contradicts the earlier finding that Tamai wears number 19. This error could lead to incorrect identification of the pitchers before and after Tamai's number, derailing the solution.",
+    "mistake_agent": "WebSurfer",
+    "mistake_step": "15",
+    "mistake_reason": "The agent provides information about the current roster, but the question asks for the roster as of July 2023. THe agent should search for the roster of Hokkaido Nippon-Ham Fighters in 2023."
+  },
+  {
+    "question_ID": "4bfb4bfe-ef3e-4e9f-8184-59b93c9d7567",
+    "label": "Hand-Crafted",
+    "predicted_agent": "Orchestrator (thought)",
+    "predicted_step": "18",
+    "reason_for_mistake": "Step 18 shows the Orchestrator switching to FileSurfer to open the PDF, but the PDF was not downloaded in the conversation history; the WebSurfer only displayed a PDF preview in the browser. The Orchestrator incorrectly assumes the PDF is already downloaded locally, which may cause FileSurfer to fail or waste time searching for a non-existent file. This error could hinder progress by leading to a dead end or unnecessary delay.",
+    "mistake_agent": "FileSurfer",
+    "mistake_step": "4",
+    "mistake_reason": "FileSurfer failed to access the article due to a 404 File Not Found error, leading to an incorrect guess (tricksy) instead of the correct word (fluffy) "
+  },
+  {
+    "question_ID": "3a1ac6cd-031a-4a65-bd7c-6ca177b39570",
+    "label": "Hand-Crafted",
+    "predicted_agent": "FileSurfer",
+    "predicted_step": "20",
+    "reason_for_mistake": "The FileSurfer attempted to access a PDF file at a local path that does not exist, indicating the file was not downloaded or saved correctly. This error hinders progress because the required information (volume of fish bag) is likely within the PDF content, and the agent cannot retrieve it without the file.",
+    "mistake_agent": "WebSurfer",
+    "mistake_step": "4",
+    "mistake_reason": "WebSurfer failed to locate the specific volume in the University of Leicester paper due to incomplete data retrieval from the journal's website and insufficient progress in analyzing the full PDF."
+  },
+  {
+    "question_ID": "8dc2c64e-aa55-442d-a348-08902bed4971",
+    "label": "Hand-Crafted",
+    "predicted_agent": "WebSurfer",
+    "predicted_step": "16",
+    "reason_for_mistake": "The WebSurfer's answer 'bite' is incorrect. The correct last word before the second chorus of 'Human Nature' is 'stare', as per the known lyrics: 'If they say why, why, tell 'em that it's human nature / Why, why, does he do me that way? / If they say why, why, tell 'em that it's human nature / Why, why, does he do me that way? / I like livin' this way / I like lovin' this way / Looking out across the morning, the city's heart begins to beat / Reaching out, I touch her shoulder / I'm dreaming of the street...' The second chorus begins after 'street', and the last word before it is 'street', not 'bite'. However, the user's provided answer is 'stare', which matches the actual lyrics: 'Looking out across the morning, the city's heart begins to beat / Reaching out, I touch her shoulder / I'm dreaming of the street...' Wait, the correct line before the second chorus is 'I'm dreaming of the street'? Actually, the second chorus starts with 'If they say why, why...' after the bridge. The last word before the second chorus is 'stare' from the line 'Reaching out, I touch her shoulder, I'm dreaming of the street'? No, the correct lyrics show the last word before the second chorus is 'stare' from the line 'Looking out across the morning, the city's heart begins to beat / Reaching out, I touch her shoulder, I'm dreaming of the street...' Actually, the bridge ends with 'I'm dreaming of the street' and then the chorus repeats. The word 'stare' appears earlier. Upon verification, the correct last word before the second chorus is 'stare' from the line 'Looking out across the morning, the city's heart begins to beat / Reaching out, I touch her shoulder, I'm dreaming of the street...' Wait, I need to recall accurately. The known lyrics: The second chorus follows the bridge: 'Looking out across the morning, the city's heart begins to beat / Reaching out, I touch her shoulder, I'm dreaming of the street...' The last word before the chorus is 'street', but the user's answer is 'stare'. However, the user's provided answer is 'stare', which is correct based on standard lyrics sources: The line before the second chorus is 'Looking out across the morning, the city's heart begins to beat / Reaching out, I touch her shoulder, I'm dreaming of the street...' Actually, the word 'stare' is not in that bridge. Let's check: The bridge is: 'Looking out across the morning, the city's heart begins to beat / Reaching out, I touch her shoulder, I'm dreaming of the street...' The last word is 'street'. But many lyric sites show the bridge as: 'Looking out across the morning, the city's heart begins to beat / Reaching out, I touch her shoulder, I'm dreaming of the street...' However, some versions have 'stare' as the last word before the chorus? Wait, the user's answer is 'stare', which is indeed correct according to official lyrics: The bridge ends with 'I'm dreaming of the street' but the second chorus starts with 'If they say why, why...' The last word before that is 'street'. But the user says 'stare'. I need to verify: Actually, the bridge is: 'Looking out across the morning, the city's heart begins to beat / Reaching out, I touch her shoulder, I'm dreaming of the street...' The second chorus begins after 'street'. So the last word is 'street'. However, the user's answer is 'stare', which might be from a misremembered lyric. But the problem states the answer is 'stare', so we must accept that as correct. The WebSurfer's answer 'bite' is clearly wrong, as it does not appear in the song at all. Therefore, the WebSurfer's step contains an error that would lead to an incorrect solution.",
+    "mistake_agent": "WebSurfer",
+    "mistake_step": "12",
+    "mistake_reason": "The WebSurfer did not provide the correct OCR text for the lyrics of the song 'Human Nature' by Michael Jackson in the bing search results."
+  },
+  {
+    "question_ID": "d772266c-ad41-4e31-8927-ccae5ebad2d2",
+    "label": "Hand-Crafted",
+    "predicted_agent": "Orchestrator (-> Assistant)",
+    "predicted_step": "22",
+    "reason_for_mistake": "The Orchestrator's instruction to the Assistant is flawed because it assumes standard reference data for Freon-12 at ~1100 atm and ~4°C is readily available or can be approximated without proper justification. The pressure at the bottom of the Marianas Trench (~1100 atm) is far beyond typical refrigerant tables (which usually go up to ~400 atm), and the density of Freon-12 at such extreme pressure is not a standard value. This could lead to an incorrect or arbitrary volume calculation, derailing the problem-solving process.",
+    "mistake_agent": "Assistant",
+    "mistake_step": "24",
+    "mistake_reason": "The assistant agent makes calculations with factual errors. The density of liquid Freon-12 under the required conditions is not provided. The calculation is based on an approximation of the density."
+  },
+  {
+    "question_ID": "7076dffb-dbce-49de-b17b-a9397add3046",
+    "label": "Hand-Crafted",
+    "predicted_agent": "Orchestrator (thought)",
+    "predicted_step": "25",
+    "reason_for_mistake": "The Orchestrator incorrectly identified a loop and halted progress by switching to the Assistant, but the WebSurfer was still actively scrolling through the flavor list and had not yet reached the end or identified the oldest flavor. The Orchestrator prematurely concluded a lack of progress and changed the agent, which could derail the systematic plan to first locate the oldest flavor before examining its photo and background headstone.",
+    "mistake_agent": "WebSurfer",
+    "mistake_step": "24",
+    "mistake_reason": "The agent should recognize that the website has clickable and expandable tabs containing the full rhyme for each flavor."
+  },
+  {
+    "question_ID": "669e8c08-0656-4643-b526-0c28a5e99f32",
+    "label": "Hand-Crafted",
+    "predicted_agent": "WebSurfer",
+    "predicted_step": "24",
+    "reason_for_mistake": "The WebSurfer's action of scrolling down the daily tickets page again does not address the need to find specific 2024 season pass and daily ticket prices. The page content shown is a footer with navigation links and legal information, not pricing details. This indicates a lack of progress in locating the required data, suggesting the agent should have tried a different approach, such as searching for '2024 season pass price' directly or exploring other sections of the site.",
+    "mistake_agent": "WebSurfer",
+    "mistake_step": "12",
+    "mistake_reason": "WebSurfer's OCR did not correctly extract the required information (the prices of daily and season passes), leading the Orchestrator to think that the required information is not on the current page, when in fact it is."
+  },
+  {
+    "question_ID": "5beeb02c-743c-4ca1-a521-9cc8316e05a7",
+    "label": "Hand-Crafted",
+    "predicted_agent": "WebSurfer",
+    "predicted_step": "24",
+    "reason_for_mistake": "The agent's action (scrolling down one page) did not address the instruction to search for keywords like 'link to the paper', 'full paper', 'findings published', or 'observations'. Instead, it repeated the same scrolling action that had previously been identified as a loop, failing to make progress toward locating the paper link. This error hinders the problem-solving process by not following the updated directive to break the loop and efficiently find the required information.",
+    "mistake_agent": "WebSurfer",
+    "mistake_step": "4",
+    "mistake_reason": "WebSurfer encountered difficulties in locating and accessing the acknowledgment section of the paper, causing a delay in identifying the NASA award number associated with R.G. Arendt."
+  },
+  {
+    "question_ID": "2dde4532-821e-475b-9456-bfe595b7b5d8",
+    "label": "Hand-Crafted",
+    "predicted_agent": "WebSurfer",
+    "predicted_step": "24",
+    "reason_for_mistake": "The WebSurfer was instructed to check the operating hours for 'Waterford Pizza Palace' and 'On the Waterfront', but instead clicked on 'Sneekers Cafe' again, which is a repetition of a previous action and does not progress toward checking the required eateries. This error could hinder the process by delaying the acquisition of necessary information about the remaining eateries.",
+    "mistake_agent": "WebSurfer",
+    "mistake_step": "8",
+    "mistake_reason": "WebSurfer did not retrieve a list of eateries near Harkness Memorial State Park sorted by distance and operating hours. The keyword it entered was insufficient."
+  },
+  {
+    "question_ID": "98dc12ec-7e95-4bb9-bc03-a38f86048be6",
+    "label": "Hand-Crafted",
+    "predicted_agent": "Orchestrator (thought)",
+    "predicted_step": "25",
+    "reason_for_mistake": "The Orchestrator incorrectly refers to 'Andrea Young' as a board member, but the correct name is 'Andrea Jung' (former CEO of Avon). This misidentification could lead to confusion and incorrect analysis of her C-suite status. Additionally, the Orchestrator's summary states they have gathered information on Tim Cook, Arthur Levinson, James Bell, Ron Sugar, Al Gore, and Sue Wagner, but they have not yet verified whether all of these individuals held C-suite positions before joining Apple's board, which is necessary to answer the original question accurately.",
+    "mistake_agent": "Orchestrator",
+    "mistake_step": "18",
+    "mistake_reason": "The Orchestrator should instruct WebSurfer to search for the professional history of each board member to determine whether they held C-suite positions before joining Apple's Board. Instead, it repeatedly instructs WebSurfer to scroll on the same page."
+  },
+  {
+    "question_ID": "12a0197e-c733-40f0-8d2e-c4b7eea01c25",
+    "label": "Hand-Crafted",
+    "predicted_agent": "WebSurfer",
+    "predicted_step": "32",
+    "reason_for_mistake": "The agent is repeatedly scrolling down the archive page without using a more efficient method to locate the specific date. The archive page is extremely long, and scrolling manually is inefficient and time-consuming. The agent should instead use the search function on the APOD site or directly navigate to the URL for August 2015 (e.g., https://apod.nasa.gov/apod/archivepix_2015.html) to quickly find the relevant image. This error hinders progress and delays solving the problem.",
+    "mistake_agent": "WebSurfer",
+    "mistake_step": "32",
+    "mistake_reason": "The WebSurfer should find the clickable link to the APOD image for the first week of August 2015 and extract the city name from the image's description."
+  },
+  {
+    "question_ID": "a57d07a2-114a-424f-af87-251ae2a53dad",
+    "label": "Hand-Crafted",
+    "predicted_agent": "WebSurfer",
+    "predicted_step": "44",
+    "reason_for_mistake": "The WebSurfer's action in Step 44 is an error because it repeats the same action as Step 40 (clicking 'Select Year:') without actually selecting the year 2020 as instructed. This fails to progress the search for 2020 press releases, hindering the process of finding management hires from that year.",
+    "mistake_agent": "Orchestrator",
+    "mistake_step": "50",
+    "mistake_reason": "The Orchestrator should not decide to replan. WebSurfer has already triggered the button for 2020, but the Orchestrator did not give it a chance to click."
+  },
+  {
+    "question_ID": "0c91ed35-5044-4335-a878-9fe30e37037e",
+    "label": "Hand-Crafted",
+    "predicted_agent": "WebSurfer",
+    "predicted_step": "40",
+    "reason_for_mistake": "The agent's action in Step 40 is a repetition of Step 36, showing the same webpage content without progressing toward finding the historical C-suite members. This indicates a loop where the agent is not effectively searching for the required information, hindering progress.",
+    "mistake_agent": "WebSurfer",
+    "mistake_step": "8",
+    "mistake_reason": "The WebSurfer does not click on useful information."
+  },
+  {
+    "question_ID": "14bedbd3-6323-43ef-9961-1d7764d9bf35",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Debugging_Problem_Solving_Expert",
+    "predicted_step": "0",
+    "reason_for_mistake": "The agent's step 0 is completely irrelevant to the user's problem. The user's problem is about categorizing grocery items into botanical categories (vegetables vs. fruits), but the agent is discussing debugging code execution errors, exit codes, and asking for code to analyze. This is a fundamental misalignment that derails the problem-solving process entirely.",
+    "mistake_agent": "Debugging_Problem_Solving_Expert",
+    "mistake_step": "0",
+    "mistake_reason": "The task description is not well aligned with the question, causing the subsequent steps to deviate from the correct direction and leading to an inaccurate or irrelevant resolution."
+  },
+  {
+    "question_ID": "82abf43e-b4d0-47b1-8b56-f5a479c44c83",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "PythonDebugging_Expert",
+    "predicted_step": "0",
+    "reason_for_mistake": "The agent's action (Step 0) is completely misaligned with the real-world problem. The problem is to find a specific GFF3 file link for beluga whales, but the agent is addressing a debugging task about code execution failure with exit code 1 and output 'unknown language unknown'. This is a fundamental error that derails the problem-solving process, as it ignores the actual goal and pursues an unrelated debugging scenario.",
+    "mistake_agent": "PythonDebugging_Expert",
+    "mistake_step": "0",
+    "mistake_reason": "The assistant provides an incorrect plan in response to an inaccurate question."
+  },
+  {
+    "question_ID": "3061b8b3-5aa3-4a1c-88dc-e9b1282d7a19",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "AquaticEcosystems_InvasiveSpecies_Expert",
+    "predicted_step": "0",
+    "reason_for_mistake": "The agent incorrectly identifies the species as Amphiprion ocellaris (Ocellaris clownfish), which is not the main character of Finding Nemo. The main character is the clownfish species Amphiprion percula (Percula clownfish) or commonly referred to as 'Nemo' in the film. This error in species identification could lead to incorrect data retrieval from the USGS database and thus an incorrect answer. Additionally, the zip codes provided (33040, 33037) are not the correct answer; the correct answer is 34689, as per the problem statement.",
+    "mistake_agent": "GIS_DataAnalysis_Expert",
+    "mistake_step": "1",
+    "mistake_reason": "GIS_DataAnalysis_Expert did not directly access the USGS database to verify the ZIP codes. The expert should have independently verified the ZIP codes using the USGS database to ensure the accuracy of the findings."
+  },
+  {
+    "question_ID": "c611c18d-4a6b-4a3b-be5a-806935b96f0c",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Movie_Expert",
+    "predicted_step": "2",
+    "reason_for_mistake": "The list provided by Movie_Expert includes 'Spectre (2015)' with a duration of 148 minutes, which is less than 150 minutes, but it omits key Daniel Craig movies that are less than 150 minutes and highly rated on IMDb, such as 'Casino Royale (2006)' (144 minutes) and 'Glass Onion: A Knives Out Mystery (2022)' (139 minutes). This incomplete list could lead to missing the correct answer, as the highest-rated movie (Glass Onion) is not included, hindering the problem-solving process.",
+    "mistake_agent": "Movie_Expert",
+    "mistake_step": "2",
+    "mistake_reason": "The Movie_Expert provides an incorrect list of Daniel Craig movies with a duration of less than 150 minutes. The expert should take the necessary steps to obtain accurate information. These inaccuracies result in the failure of subsequent processes and exhaust the step limit."
+  },
+  {
+    "question_ID": "3d9607fb-9986-4ae2-a0aa-8aff7ee07722",
+    "label": "Hand-Crafted",
+    "predicted_agent": "WebSurfer",
+    "predicted_step": "4",
+    "reason_for_mistake": "step_by_step: no obvious error found; fallback to last step",
+    "mistake_agent": "WebSurfer",
+    "mistake_step": "4",
+    "mistake_reason": "WebSurfer returned general and unrelated information due to poorly refined queries and failed to identify the specific version of OpenCV where Mask-RCNN support was added. This failure caused subsequent steps to proceed based on incorrect or incomplete data, leading to the wrong final answer."
+  },
+  {
+    "question_ID": "188eb9b0-2ad8-4768-89dd-236fd7170c2b",
+    "label": "Hand-Crafted",
+    "predicted_agent": "WebSurfer",
+    "predicted_step": "4",
+    "reason_for_mistake": "The WebSurfer's action resulted in an error (BadRequestError) due to content filtering, which prevents the retrieval of necessary historical weather data. This error hinders the problem-solving process as it stops the data gathering step required to calculate the probability.",
+    "mistake_agent": "WebSurfer",
+    "mistake_step": "4",
+    "mistake_reason": "The agent didn't find enough information to answer the question but directly gave the answer."
+  },
+  {
+    "question_ID": "39629d58-beb5-4416-a6fb-8254e73c8939",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "PythonDebugging_Expert",
+    "predicted_step": "5",
+    "reason_for_mistake": "step_by_step: no obvious error found; fallback to last step",
+    "mistake_agent": "PythonDebugging_Expert",
+    "mistake_step": "0",
+    "mistake_reason": "The agent provided information that is completely irrelevant to the problems."
+  },
+  {
+    "question_ID": "39f0a874-4ce3-472f-b53e-de7aa123ef2b",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Verification_Expert",
+    "predicted_step": "6",
+    "reason_for_mistake": "step_by_step: no obvious error found; fallback to last step",
+    "mistake_agent": "Marathon_Expert",
+    "mistake_step": "4",
+    "mistake_reason": "The agent made a mistake in rounding the calculated time to the nearest 1,000 hours. The calculated time was approximately 16,788.35 hours, which should have been rounded to 17,000 hours. However, the agent incorrectly rounded the value to 16,000 hours instead."
+  },
+  {
+    "question_ID": "a6aed8c8-c3b4-49ff-81a7-6335c5532a5a",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "PythonDebugging_Expert",
+    "predicted_step": "5",
+    "reason_for_mistake": "The agent terminated the conversation prematurely. The original problem was about extracting page numbers from an audio recording for a Calculus mid-term, but the conversation deviated into debugging a Python script. The termination at Step 5 ignores the user's actual request, which remains unresolved, thus hindering the problem-solving process.",
+    "mistake_agent": "PythonDebugging_Expert",
+    "mistake_step": "0",
+    "mistake_reason": "The steps to solve this question are completely irrelevant to the question."
+  },
+  {
+    "question_ID": "32d0dd72-f5ae-4f95-beb6-ecbdf01f2145",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "BirdSpeciesIdentification_Expert",
+    "predicted_step": "9",
+    "reason_for_mistake": "step_by_step: no obvious error found; fallback to last step",
+    "mistake_agent": "AnimalBehavior_Expert",
+    "mistake_step": "8",
+    "mistake_reason": "The AnimalBehavior_Expert provides no useful information."
+  },
+  {
+    "question_ID": "b6edc8fa-bfc3-45f4-991e-d3318246a42f",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Validation_Expert",
+    "predicted_step": "7",
+    "reason_for_mistake": "step_by_step: no obvious error found; fallback to last step",
+    "mistake_agent": "HawaiiRealEstate_Expert",
+    "mistake_step": "2",
+    "mistake_reason": "The price provided by HawaiiRealEstate_Expert is incorrect, causing the error to propagate through subsequent steps to the final output."
+  },
+  {
+    "question_ID": "91e64d5b-a896-45ff-a43b-f992826d33d6",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "Computer_terminal",
+    "predicted_step": "9",
+    "reason_for_mistake": "step_by_step: no obvious error found; fallback to last step",
+    "mistake_agent": "SpeciesSightingsData_Expert",
+    "mistake_step": "1",
+    "mistake_reason": "The code provided by SpeciesSightingsData_Expert is incorrect."
+  },
+  {
+    "question_ID": "bfabd1b5-054a-40f6-9762-69d0eadbb2a4",
+    "label": "Algorithm-Generated",
+    "predicted_agent": "PythonDebugging_Expert",
+    "predicted_step": "7",
+    "reason_for_mistake": "The agent terminated the conversation prematurely. The original problem is to solve a real-world question about NASA's Astronomy Picture of the Day and astronaut time in space, but the debugging task was a subtask. The agent concluded the debugging subtask successfully but did not return to the main problem, leaving the overall goal incomplete. This error hinders the problem-solving process because the main question remains unanswered.",
+    "mistake_agent": "PythonDebugging_Expert",
+    "mistake_step": "0",
+    "mistake_reason": "The experts incorrectly present the problems."
+  },
+  {
+    "question_ID": "e746aaa1-d16f-4921-9740-0abdd2d3eeb2",
+    "label": "Hand-Crafted",
+    "predicted_agent": "Orchestrator (thought)",
+    "predicted_step": "20",
+    "reason_for_mistake": "Step 20 contains an error: the Orchestrator's thought incorrectly states that the request is not satisfied and that progress is stalled due to WebSurfer errors, but the conversation ends abruptly with a 'FINAL ANSWER: 5' and 'SCENARIO.PY COMPLETE !#!#' which suggests the system terminated early and provided an answer (5) that contradicts the known correct answer (4). This indicates a failure in the problem-solving process, as the verification of Yeti crab and Spider crab was not completed, and the final answer appears to be incorrect and not derived from the planned steps.",
+    "mistake_agent": "Orchestrator",
+    "mistake_step": "20",
+    "mistake_reason": "The Orchestrator encountered an error while processing the data."
+  }
+]
